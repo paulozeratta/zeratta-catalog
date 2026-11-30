@@ -1,9 +1,6 @@
 'use strict';
-/* Importação da aba Página1 da planilha CJ: colunas A, C, E, G, I, K.
-   A planilha original está privada: importação manual CSV é o modo seguro.
-   Consulta pública é apenas opcional e nunca necessária para abrir o catálogo. */
+/* Importação segura de múltiplas abas CJ. Exige Fall/Winter + Accs para impedir sincronização parcial. */
 const CJ_SHEET_ID='1VK3Q6wIYbjOpqsS1RhyD7mqwmraLlegehcPAQKDg_RA';
-const CJ_COLS=[0,2,4,6,8,10];
 // Itens removidos por decisão da ZERATTA; não reimportar da planilha CJ.
 const CJ_EXCLUDED_IDS=new Set(['cj-1447860782342737920','cj-2611090929201605000']);
 let cjPendingProducts=null;
@@ -31,30 +28,44 @@ function cjUrlToItem(url,category,number){
   .replace(/\s+/g,' ').trim().replace(/\b[a-z]/g,x=>x.toUpperCase()).replace(/Men'S/g,"Men's");
  return {id,number,shopTitle:old?.shopTitle||fromSlug,before:old?.before||fromSlug,
   shopHandle:old?.shopHandle||'',storeUrl:old?.storeUrl||'',adminUrl:old?.adminUrl||'',sourceUrl:url,image:old?.image||'',
-  status:old?.status||'MINERADO',category,origin:'Novo',date:'2026-11-19',
+  status:old?.status||'MINERADO',category,origin:old?.origin||'Novo',date:'2026-11-30',
   price:null,priceMax:null,cost:null,variants:old?.variants??null,sourceOriginalNumbers:[],
-  supplierNumber:null,confidence:'cj_link',issues:[],freight:null,
-  notes:'',supplierSKU:'',unitCostWorstVariant:null,
-  shopifyPublishedPrice:null,shopifyPublishedCompareAt:null,
-  originalShopifyPrice:null,recommendedSale:null,
-  shopifyPriceSource:'Planilha CJ · custos e preços não informados',shopifyLinkedAt:old?.shopifyLinkedAt||null,imageSource:old?.imageSource||null};
+  supplierNumber:null,confidence:old?.confidence||'cj_link',issues:old?.issues||[],freight:old?.freight??null,
+  notes:old?.notes||'',supplierSKU:old?.supplierSKU||'',unitCostWorstVariant:old?.unitCostWorstVariant??null,
+  shopifyPublishedPrice:old?.shopifyPublishedPrice??null,shopifyPublishedCompareAt:old?.shopifyPublishedCompareAt??null,
+  originalShopifyPrice:old?.originalShopifyPrice??null,recommendedSale:old?.recommendedSale??null,
+  shopifyPriceSource:old?.shopifyPriceSource||'Planilha CJ · custos e preços não informados',shopifyLinkedAt:old?.shopifyLinkedAt||null,imageSource:old?.imageSource||null};
 }
-function cjReadSheetRows(rows){
- if(!Array.isArray(rows)||rows.length<2)throw Error('Planilha vazia');
- const categories=CJ_COLS.map(i=>String(rows[0]?.[i]||'').replace(/\s*\(\d+\)\s*$/,'').trim());
- if(categories.some(x=>!x))throw Error('CSV incompatível: use a aba Página1 com categorias nas colunas A, C, E, G, I e K');
- const products=[],seen=new Set();
- for(let i=0;i<CJ_COLS.length;i++){
-  const col=CJ_COLS[i];
-  for(const row of rows.slice(1)){
-   const url=String(row[col]||'').trim();if(!url)continue;
-   const item=cjUrlToItem(url,categories[i],products.length+1);
-   if(CJ_EXCLUDED_IDS.has(item.id))continue;
-   if(seen.has(item.id))continue;
-   seen.add(item.id);products.push(item);
+function cjNormalizeCategory(raw){
+ const value=String(raw||'').replace(/\s*\(\d+\)\s*$/,'').trim().toUpperCase();
+ return value==='BOOTS'?'LEATHER BOOTS':value;
+}
+function cjReadSheetFiles(files){
+ if(!Array.isArray(files)||!files.length)throw Error('Selecione os CSVs das abas Fall/Winter e Accs.');
+ const products=[],seen=new Set(),duplicates=new Set(),categories=new Set();
+ for(const file of files){
+  const rows=file.rows;
+  if(!Array.isArray(rows)||rows.length<2)continue;
+  const headers=rows[0]||[];
+  for(let col=0;col<headers.length;col++){
+   const raw=String(headers[col]||'').replace(/\s*\(\d+\)\s*$/,'').trim();
+   if(!raw||/adicionar depois/i.test(raw))continue;
+   const category=cjNormalizeCategory(raw);
+   categories.add(raw.toUpperCase());
+   for(const row of rows.slice(1)){
+    const url=String(row[col]||'').trim();if(!url)continue;
+    const item=cjUrlToItem(url,category,products.length+1);
+    if(CJ_EXCLUDED_IDS.has(item.id))continue;
+    if(seen.has(item.id)){duplicates.add(item.id);continue;}
+    seen.add(item.id);products.push(item);
+   }
   }
  }
- if(products.length===0)throw Error('Não há links de produto CJ na aba');
+ const hasFall=[...categories].some(x=>/HOODIES|LEATHER JACKET|BOOTS|PUFFER|SWEATER|SWEATSHIRTS/.test(x));
+ const hasAccs=[...categories].some(x=>/SUNGLASSES|WALLETS|BELTS/.test(x));
+ if(!hasFall||!hasAccs)throw Error('Importação parcial bloqueada. Selecione juntos os CSVs Fall/Winter e Accs; Summer é opcional.');
+ if(duplicates.size)throw Error('IDs CJ duplicados entre abas: '+[...duplicates].slice(0,10).join(', '));
+ if(!products.length)throw Error('Não há links de produto CJ nas abas selecionadas.');
  return products;
 }
 function cjApplyCatalog(next,message){
@@ -76,11 +87,7 @@ function cjApplyCatalog(next,message){
   const opt=document.createElement('option');opt.value=name;
   opt.textContent=name+' ('+PRODUCTS.filter(p=>p.category===name).length+')';category.append(opt);
  }
- $('count-all').textContent=PRODUCTS.length;
- $('count-new').textContent=PRODUCTS.length;
- $('count-old').textContent=new Set(PRODUCTS.map(p=>p.category)).size;
- $('count-links').textContent=PRODUCTS.filter(p=>validSupplierUrl(p.sourceUrl)).length;
- $('count-freight').textContent=PRODUCTS.filter(p=>p.freight==null).length;
+ refreshCatalogMetrics();
  $('visible-total').textContent=' / '+PRODUCTS.length;
  render();
  $('sheet-sync-status').textContent=message+' · '+PRODUCTS.length+' produtos, '+new Set(PRODUCTS.map(p=>p.category)).size+' categorias. Fretes individuais mantidos sem preenchimento.';
@@ -88,17 +95,20 @@ function cjApplyCatalog(next,message){
 }
 $('sheet-csv-btn').addEventListener('click',()=>$('sheet-csv-file').click());
 $('sheet-csv-file').addEventListener('change',async e=>{
- const file=e.target.files[0];if(!file)return;
+ const files=[...e.target.files||[]];if(!files.length)return;
  try{
-  const next=cjReadSheetRows(cjCsvParse(await file.text()));
-  cjApplyCatalog(next,'CSV carregado no catálogo');
+  const imported=[];
+  for(const file of files)imported.push({name:file.name,rows:cjCsvParse(await file.text())});
+  const next=cjReadSheetFiles(imported);
+  cjApplyCatalog(next,'CSV das abas Fall/Winter + Accs carregado');
   cjPendingProducts=next;
   $('sheet-publish-btn').disabled=false;
-  $('sheet-sync-status').textContent='CSV importado: '+next.length+' itens. Clique Publicar catálogo no GitHub para atualizar a versão compartilhada. Frete permanece vazio na base importada.';
-  toast('Nova versão carregada; clique Publicar no GitHub para sincronizar.');
+  $('sheet-sync-status').textContent='CSV importado: '+next.length+' produtos elegíveis. Clique Publicar catálogo no GitHub para atualizar a versão compartilhada. Fretes não são preenchidos automaticamente.';
+  toast('Base completa carregada; clique Publicar no GitHub para sincronizar.');
  }catch(err){alert('Falha na importação: '+err.message)}
  finally{e.target.value=''}
 });
+
 $('sheet-publish-btn').addEventListener('click',async()=>{
  if(!cjPendingProducts)return;
  if(!cloud.token){alert('Conecte primeiro seu token GitHub com Contents Read/Write na seção de sincronização.');return}
@@ -120,19 +130,4 @@ $('sheet-publish-btn').addEventListener('click',async()=>{
   cjPendingProducts=null;toast('Lista publicada no GitHub.');
  }catch(err){alert('Não foi possível publicar: '+err.message);button.disabled=false}
 });
-async function cjAttemptOnline(){
- // A planilha pode ser privada. Sem autorização de leitura externa, preservar snapshot.
- const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),4500);
- try{
-  const url='https://docs.google.com/spreadsheets/d/'+CJ_SHEET_ID+'/gviz/tq?tqx=out:csv&gid=0';
-  const response=await fetch(url,{signal:controller.signal,cache:'no-store'});
-  if(!response.ok)throw Error('HTTP '+response.status);
-  const next=cjReadSheetRows(cjCsvParse(await response.text()));
-  if(cjApplyCatalog(next,'Atualização lida da planilha (prévia deste navegador)')){
-   cjPendingProducts=next;$('sheet-publish-btn').disabled=false;
-  }else $('sheet-sync-status').textContent='Catálogo sincronizado com a versão consultável da planilha: '+PRODUCTS.length+' produtos.';
- }catch(_){
-  $('sheet-sync-status').textContent='Base CJ publicada: '+PRODUCTS.length+' produtos. Planilha privada: para novas alterações, importe um CSV da aba Página1 e publique no GitHub.';
- }finally{clearTimeout(timer)}
-}
-cjAttemptOnline();
+$('sheet-sync-status').textContent='Base CJ publicada: '+PRODUCTS.length+' produtos. Para sincronizar, selecione juntos os CSVs Fall/Winter e Accs; Summer é opcional.';
