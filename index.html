@@ -9,7 +9,7 @@
 :root{--ink:#1d1819;--wine:#1a0709;--sub:#766f71;--border:#e5e1df;--bg:#f8f8f7;--paper:#fff;--soft:#f4f2f1;--red:#9e4b40;--green:#396d55;--gold:#866a37;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--bg)}
 *{box-sizing:border-box}body{margin:0}button,input,select,textarea{font:inherit}button{cursor:pointer}a{text-decoration:none;color:inherit}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid #703c45;outline-offset:2px}
 .top{background:var(--wine);color:#fff;padding:35px max(22px,calc((100% - 1420px)/2)) 32px}.eyebrow{font-size:10px;letter-spacing:.18em;text-transform:uppercase;opacity:.73;font-weight:680}.top h1{font-size:clamp(25px,3.3vw,38px);letter-spacing:-.04em;font-weight:630;margin:11px 0 8px;line-height:1.12}.top p{margin:0;color:#ddd5d5;max-width:920px;line-height:1.65;font-size:13px}.topline{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.topdate{border:1px solid #6b5558;border-radius:7px;padding:8px 11px;font-size:11px;white-space:nowrap;color:#f4ecec}
-.wrap{max-width:1456px;margin:auto;padding:27px 22px 80px}.metrics{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}.metric{background:#fff;border:1px solid var(--border);padding:18px 16px;border-radius:9px;min-width:0}.metric b{display:block;font-size:28px;letter-spacing:-.035em;font-variant-numeric:tabular-nums;font-weight:620;line-height:1.18}.metric span{display:block;margin-top:6px;color:var(--sub);font-size:11px;line-height:1.4}
+.wrap{max-width:1456px;margin:auto;padding:27px 22px 80px}.metrics{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}.metric{background:#fff;border:1px solid var(--border);padding:18px 16px;border-radius:9px;min-width:0}.metric b{display:block;font-size:28px;letter-spacing:-.035em;font-variant-numeric:tabular-nums;font-weight:620;line-height:1.18}.metric span{display:block;margin-top:6px;color:var(--sub);font-size:11px;line-height:1.4}
 .notice{background:#fff;border:1px solid var(--border);border-radius:9px;padding:17px 18px;margin:14px 0 22px;font-size:12px;line-height:1.7;display:flex;gap:22px;align-items:start}.notice strong{font-size:12px}.notice p{margin:2px 0 0;color:#625b5c}.notice .text{flex:1}.notice .toggle{flex-shrink:0;font-size:12px;background:var(--soft);border:1px solid var(--border);border-radius:6px;padding:10px 12px}.details-panel{display:none;margin-top:12px;color:#5a5254}.details-panel.open{display:block}.details-panel li{margin:4px 0}
 .bar{position:sticky;top:0;z-index:20;background:rgba(248,248,247,.97);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:14px 0;margin-bottom:14px}.filters{display:grid;grid-template-columns:minmax(210px,1.6fr) repeat(3,minmax(124px,1fr));gap:9px}.filters input,.filters select{width:100%;height:41px;border:1px solid #ddd8d6;border-radius:7px;background:#fff;padding:0 12px;font-size:12px;color:var(--ink)}.tools{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:9px}.tools button{padding:9px 12px;border:1px solid #ded7d5;background:#fff;border-radius:6px;color:#3a3032;font-size:11px}.tools button:hover{background:#f1edeb}.tools span{color:var(--sub);font-size:11px;margin-left:auto}.sortNote{font-size:11px;color:#777173;margin:4px 0 13px;line-height:1.6}
 .section-title{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:5px 0 13px}.section-title h2{font-size:17px;font-weight:650;margin:0;letter-spacing:-.02em}.section-title small{font-size:11px;color:var(--sub)}.list{display:grid;gap:11px}
@@ -166,18 +166,19 @@ if(hex===PASS_HASH)ok();else document.getElementById('zeratta-access-error').tex
 <header class="top">
  <div class="topline"><div class="eyebrow">Zeratta / Operações / Central de Produtos</div><div class="topdate">Catálogo atualizado · 16 NOV 2026</div></div>
  <h1>Catálogo e simulador de rentabilidade · USA / USD</h1>
- <p>Catálogo CJ Dropshipping sincronizado com os novos produtos da planilha. Busque por nome, categoria, link ou ID; os campos financeiros estão prontos para edição.</p>
+ <p>Catálogo CJ Dropshipping sincronizado com a planilha e auditado com a Shopify em 30/11/2026. Cada ficha apresenta Zeratta Admin, Link CJ e Link Zeratta; vínculos não confirmados ficam sinalizados, sem endereços inventados.</p>
  <nav class="zeratta-catalog-nav" aria-label="Ferramentas do catálogo"><a class="zeratta-calculator-link" href="precificacao/">Calculadora de precificação <span aria-hidden="true">↗</span></a></nav>
 </header>
 <main class="wrap">
  <section class="metrics" aria-label="Indicadores do catálogo">
-<div class="metric"><b id="count-all">159</b><span>Produtos da planilha</span></div>
-<div class="metric"><b id="count-new">159</b><span>Novos produtos</span></div>
-<div class="metric"><b id="count-old">6</b><span>Categorias</span></div>
-<div class="metric"><b id="count-links">159</b><span>Links CJ</span></div>
-<div class="metric"><b id="count-freight">159</b><span>Fretes em branco</span></div>
+<div class="metric"><b id="count-all">333</b><span>Produtos CJ no catálogo</span></div>
+<div class="metric"><b id="count-shopify">244</b><span>Produtos Shopify · 30/11</span></div>
+<div class="metric"><b id="count-new">185</b><span>Vínculos Shopify confirmados</span></div>
+<div class="metric"><b id="count-freight">148</b><span>Vínculos Shopify pendentes</span></div>
+<div class="metric"><b id="count-old">9</b><span>Categorias</span></div>
+<div class="metric"><b id="count-links">333</b><span>Links CJ</span></div>
 </section>
- <section class="notice"><div class="text"><strong>Catálogo CJ · Fonte: planilha de mineração 19/11/2026</strong><p>A base atual possui 159 links CJ; dois produtos foram removidos e bloqueados para reimportação automática. As fotos, links da Zeratta e links do Admin foram associados às fichas de produtos confirmadas na Shopify. Os campos FRETE permanecem vazios; preços e custos não foram importados da planilha.</p><div id="audit-extra" class="details-panel"><ul><li>Base: seis categorias conforme a aba Página1.</li><li>ID de cada produto obtido da URL CJ; registros únicos.</li><li>Importação do CSV disponível para atualizações posteriores.</li></ul></div></div><button class="toggle" id="audit-toggle" type="button" aria-expanded="false">Ver detalhes</button></section>
+ <section class="notice"><div class="text"><strong>Catálogo CJ · auditoria de sincronização em 30/11/2026</strong><p>O catálogo contém 333 registros CJ elegíveis, sem duplicações de ID. Foram confirmados 185 vínculos com a Shopify; 148 registros permanecem pendentes (147 acessórios sem correspondência CJ segura e 1 produto antigo não localizado). Dois IDs continuam bloqueados pela regra de exclusão. A Shopify tem 244 produtos ativos; 59 acessórios ainda não possuem origem CJ confirmada. Nenhum produto foi criado, editado ou excluído na Shopify nesta auditoria.</p><div id="audit-extra" class="details-panel"><ul><li>Fontes conferidas: abas Fall/Winter, Accs e Summer.</li><li>Correspondências antigas verificadas por Shopify ID e handle; 28 novos vínculos confirmados por título exato.</li><li>Os 59 acessórios ativos sem CJ confirmado estão listados na aba Shopify Sync; não foram associados por semelhança de título.</li><li>Para futuras importações, selecione juntos os CSVs Fall/Winter e Accs. Summer é opcional; arquivos parciais são bloqueados para evitar perda de registros.</li></ul></div></div><button class="toggle" id="audit-toggle" type="button" aria-expanded="false">Ver detalhes</button></section>
  <section class="us-sim-banner" aria-label="Modelo financeiro USA em USD"><strong>USA · 100% USD · SEM CONVERSÃO DE MOEDAS</strong>
  Preço e custo não informados na planilha. CPA, processamento, frete e rentabilidade podem ser simulados em USD. CPA inicial de US$35/pedido, processamento de 5,99%, lucro-alvo de US$12 por pedido e reserva tributária de 0%: premissas editáveis.
  <small>O campo de frete de origem foi deixado em branco em todos os produtos.</small></section>
@@ -215,7 +216,7 @@ if(hex===PASS_HASH)ok();else document.getElementById('zeratta-access-error').tex
    <select id="audit"><option value="">Todos os registros</option><option value="sem_eprolo">Sem link CJ</option><option value="freight">Frete em branco</option></select>
   </div>
   <div class="tools">
-   <button type="button" id="export-csv">Exportar CSV atualizado</button><button id="sheet-csv-btn" type="button">Importar CSV da planilha</button><input class="sr-only" id="sheet-csv-file" type="file" accept="text/csv,.csv"><button id="sheet-publish-btn" type="button" disabled>Publicar catálogo no GitHub</button>
+   <button type="button" id="export-csv">Exportar CSV atualizado</button><button id="sheet-csv-btn" type="button">Importar CSVs das abas</button><input class="sr-only" id="sheet-csv-file" type="file" accept="text/csv,.csv" multiple><button id="sheet-publish-btn" type="button" disabled>Publicar catálogo no GitHub</button>
    <button type="button" id="export-json">Exportar backup JSON</button>
    <button type="button" id="import-json">Importar backup JSON</button>
    <input class="sr-only" id="import-file" type="file" accept="application/json,.json">
@@ -223,14 +224,14 @@ if(hex===PASS_HASH)ok();else document.getElementById('zeratta-access-error').tex
    <span id="save-status">Títulos e notas: alterações locais; fretes, links e preços: GitHub disponível</span>
   </div>
  </section>
- <div class="section-title"><h2>Produtos <span id="visible-count">159</span><small id="visible-total"> / 159</small></h2><small>Ordem e categorias conforme a planilha</small></div>
- <p class="sortNote" id="sheet-sync-status">Base CJ sincronizada em 19/11/2026. A planilha é privada; atualizações podem ser importadas como CSV e publicadas no GitHub. Nenhum frete foi preenchido.</p>
+ <div class="section-title"><h2>Produtos <span id="visible-count">333</span><small id="visible-total"> / 333</small></h2><small>Ordem e categorias conforme a planilha</small></div>
+ <p class="sortNote" id="sheet-sync-status">Base CJ atualizada em 30/11/2026. Para sincronizar alterações futuras, selecione juntos os CSVs Fall/Winter e Accs; a aba Summer é opcional.</p>
  <div id="items" class="list" aria-live="polite"></div>
  <div id="empty" class="empty" hidden>Nenhum produto encontrado. Ajuste os filtros.</div>
- <p class="foot">Fonte: planilha MINERAÇÃO CJ DROPSHIPPING (19/11/2026). Todos os valores monetários exibidos estão em USD. Preços, custos e fretes precisam ser informados quando disponíveis. O simulador fornece estimativas de contribuição, não lucro contábil garantido. Alterações feitas aqui não atualizam a Shopify.</p>
+ <p class="foot">Fonte: planilha MINERAÇÃO CJ DROPSHIPPING (30/11/2026). Todos os valores monetários exibidos estão em USD. Preços, custos e fretes precisam ser informados quando disponíveis. O simulador fornece estimativas de contribuição, não lucro contábil garantido. Alterações feitas aqui não atualizam a Shopify.</p>
  <div class="footeractions"><button type="button" onclick="window.print()">Imprimir catálogo</button><button type="button" id="go-top">Voltar ao topo</button></div>
 </main><div class="toast" id="toast" role="status"></div>
-<script src="data/products.js?v=cj-20261119-removed2"></script>
+<script src="data/products.js?v=cj-20261130-sync1"></script>
 <script>
 'use strict';
 const PRODUCTS=window.ZERATTA_PRODUCTS;
@@ -238,6 +239,15 @@ const PRODUCTS=window.ZERATTA_PRODUCTS;
 const state={saved:{},search:'',origin:'',category:'',audit:''};
 const $=id=>document.getElementById(id);
 const byId=new Map(PRODUCTS.map(p=>[p.id,p]));
+function refreshCatalogMetrics(){
+ const linked=PRODUCTS.filter(p=>p.storeUrl&&p.adminUrl).length;
+ if($('count-all'))$('count-all').textContent=PRODUCTS.length;
+ if($('count-new'))$('count-new').textContent=linked;
+ if($('count-old'))$('count-old').textContent=new Set(PRODUCTS.map(p=>p.category)).size;
+ if($('count-links'))$('count-links').textContent=PRODUCTS.filter(p=>validSupplierUrl(p.sourceUrl)).length;
+ if($('count-freight'))$('count-freight').textContent=PRODUCTS.length-linked;
+ if($('visible-total'))$('visible-total').textContent=' / '+PRODUCTS.length;
+}
 
 
 const CLOUD_REPO='paulozeratta/zeratta-catalog';
@@ -429,16 +439,17 @@ function getFilteredProducts(){return PRODUCTS.filter(p=>{
 function render(){const list=getFilteredProducts();
   $('visible-count').textContent=list.length;$('empty').hidden=list.length>0;
  $('items').innerHTML=list.map(p=>{
- const titleBefore=value(p,'before'), titleAfter=value(p,'after');const strong=p.confidence==='titulo_forte',supplierUrl=String(value(p,'sourceUrl')||'').trim(),hasSupplier=validSupplierUrl(supplierUrl);const resultLabel=hasSupplier?'Link CJ da planilha':'Sem link CJ';const resultCls=hasSupplier?'linked':'review';
- const supplier=hasSupplier?'<a class="action primary" href="'+E(supplierUrl)+'" target="_blank" rel="noopener noreferrer">CJ ↗</a>':'<span class="action disabled" title="URL de fornecedor ainda não identificada">CJ —</span>';
+ const titleBefore=value(p,'before'), titleAfter=value(p,'after');const strong=p.confidence==='titulo_forte',supplierUrl=String(value(p,'sourceUrl')||'').trim(),hasSupplier=validSupplierUrl(supplierUrl),shopifyLinked=!!(p.storeUrl&&p.adminUrl);const resultLabel=shopifyLinked?(strong?'Vínculo forte':'Shopify vinculada'):(p.status==='REMOVIDO'?'Shopify não localizada':'Shopify pendente');const resultCls=shopifyLinked?'linked':'review';
+ const supplier=hasSupplier?'<a class="action primary" href="'+E(supplierUrl)+'" target="_blank" rel="noopener noreferrer">Link CJ ↗</a>':'<span class="action disabled" title="URL de fornecedor ainda não identificada">Link CJ —</span>';
  const linkInput='<div class="supplier-url-edit"><label for="source-'+p.id+'">Link CJ do produto</label><input type="url" id="source-'+p.id+'" placeholder="https://cjdropshipping.com/product/..." data-source-link="1" data-id="'+p.id+'" value="'+E(supplierUrl)+'" spellcheck="false"><small>Salvar ao sair do campo. Sincroniza entre dispositivos quando conectado ao GitHub.</small></div>';
- const storefront=p.storeUrl?'<a class="action" href="'+E(p.storeUrl)+'" target="_blank" rel="noopener noreferrer">Zeratta '+(p.status==='DRAFT'?' (não publicado)':'')+' ↗</a>':'<span class="action disabled">Loja · não localizada</span>';
+ const storefront=p.storeUrl?'<a class="action" href="'+E(p.storeUrl)+'" target="_blank" rel="noopener noreferrer">Link Zeratta '+(p.status==='DRAFT'?' (não publicado)':'')+' ↗</a>':'<span class="action disabled">Link Zeratta —</span>';
+ const adminLink=p.adminUrl?'<a class="action" href="'+E(p.adminUrl)+'" target="_blank" rel="noopener noreferrer">Zeratta Admin ↗</a>':'<span class="action disabled" title="Produto ainda sem correspondência confirmada na Shopify">Zeratta Admin —</span>';
  const sourceRef=hasSupplier?'Produto CJ · '+E(p.id):'Link CJ não informado';
  const priceRange=p.priceMax>p.price?' · até '+usd(p.priceMax)+' em outras variantes':'';
  return '<article class="product" id="item-'+p.id+'" data-product="'+p.id+'">'+
  '<div class="sequence">'+String(p.number).padStart(2,'0')+'</div>'+
  (p.image?(p.storeUrl?'<a href="'+E(p.storeUrl)+'" target="_blank" rel="noopener noreferrer" title="Abrir produto na Zeratta">':'')+'<img class="image" src="'+E(p.image)+'" alt="Produto Zeratta: '+E(p.shopTitle)+'" loading="lazy" decoding="async" onerror="this.replaceWith(document.createTextNode(\'Foto indisponível\'))">'+(p.storeUrl?'</a>':''):'<div class="photo-empty">Sem foto</div>')+
- '<div class="product-main"><div class="intro"><div class="heading"><span class="chip">'+E(p.category)+'</span><span class="chip '+(p.origin==='Anterior'?'old':'')+'">'+E(p.origin)+'</span><span class="chip '+(p.status==='DRAFT'?'draft':'')+'">'+E(p.status)+'</span><span class="chip '+resultCls+'">'+resultLabel+'</span></div>'+
+ '<div class="product-main"><div class="intro"><div class="heading"><span class="chip">'+E(p.category)+'</span><span class="chip '+(p.origin==='Anterior'?'old':'')+'">'+E(p.origin)+'</span><span class="chip '+(p.status==='DRAFT'?'draft':p.status==='REMOVIDO'?'removed':!shopifyLinked?'pending':'')+'">'+E(p.status)+'</span><span class="chip '+resultCls+'">'+resultLabel+'</span></div>'+
  '<h3 class="main-title">'+E(p.shopTitle)+'</h3><div class="meta">'+E(sourceRef)+' · '+(p.variants?p.variants+' variantes':'Variantes não informadas')+' · ID '+E(p.id)+'</div></div>'+
  '<div class="titles"><div class="tbox"><div class="field-head"><label for="before-'+p.id+'">01 / Nome da URL CJ</label><button type="button" class="copy-small" data-copy="before" data-id="'+p.id+'">Copiar</button></div><textarea id="before-'+p.id+'" data-edit="before" data-id="'+p.id+'" placeholder="Título original não confirmado" spellcheck="false">'+E(titleBefore)+'</textarea></div>'+
  '<div class="tbox"><div class="field-head"><label for="after-'+p.id+'">02 / Título editável</label><button type="button" class="copy-small" data-copy="after" data-id="'+p.id+'">Copiar</button></div><textarea id="after-'+p.id+'" data-edit="after" data-id="'+p.id+'" spellcheck="false">'+E(titleAfter)+'</textarea></div></div>'+
@@ -452,10 +463,10 @@ function render(){const list=getFilteredProducts();
   '<div class="money-field"><label for="cost-'+p.id+'">Custo do produto · USD (editável)</label><div class="currency"><input id="cost-'+p.id+'" type="number" min="0" step="0.01" inputmode="decimal" data-edit="cost" data-id="'+p.id+'" value="'+E(value(p,'cost'))+'"></div></div>'+
   '<div class="money-field"><label for="freight-'+p.id+'">Frete de origem · USD (opcional)</label><div class="currency"><input id="freight-'+p.id+'" type="number" min="0" step="0.01" inputmode="decimal" data-edit="freight" data-id="'+p.id+'" value="'+E(value(p,'freight'))+'"></div></div>'+
   '</div><div class="total"><span>CUSTO TOTAL · USD<br>produto + frete registrado</span><strong data-total="'+p.id+'">—</strong></div><p class="hint" data-total-hint="'+p.id+'">Verifique cotação para USA</p>'+
-  '<div class="actions">'+supplier+storefront+(p.adminUrl?'<a class="action" href="'+E(p.adminUrl)+'" target="_blank" rel="noopener noreferrer">Admin ↗</a>':'')+'</div>'+(!hasSupplier?linkInput:'')+
+  '<div class="actions">'+adminLink+supplier+storefront+'</div>'+(!hasSupplier?linkInput:'')+
  '<details class="notes"><summary>Notas, SKU e link CJ</summary>'+(hasSupplier?linkInput:'')+'<input type="text" placeholder="SKU CJ (opcional, para conciliação)" value="'+E(value(p,'supplierSKU'))+'" data-edit="supplierSKU" data-id="'+p.id+'" aria-label="SKU do fornecedor"><textarea placeholder="Observações internas, medidas, cores, logística..." data-edit="notes" data-id="'+p.id+'">'+E(value(p,'notes'))+'</textarea></details>'+
  '<p class="fineprint">Custo e frete não informados · '+E(p.shopifyPriceSource)+'. Frete, preço e link CJ: salvos no GitHub quando conectado.</p></aside></article>'
- }).join('');updateTotals();$('count-links').textContent=PRODUCTS.filter(p=>validSupplierUrl(value(p,'sourceUrl'))).length;}
+ }).join('');updateTotals();refreshCatalogMetrics();}
 function csvEncode(s){const v=String(s??'');return /[",\r\n;]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v}
 function download(name,text,type){const blob=new Blob([text],{type});const u=URL.createObjectURL(blob);const a=document.createElement('a');a.href=u;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1500)}
 function exportCSV(){const head=['Nº','Nº HTML original','ID CJ','Data origem','Status','Categoria','Título antes EPROLO','Título depois Shopify (local)','Preço normal USD','Desconto %','Preço promocional USD','Custo base USD','Frete USD','Custo total USD','Variantes','Situação do vínculo','SKU fornecedor (local)','Notas locais','CJ URL','Loja URL','Admin URL','Foto URL'];const out=[head];for(const p of PRODUCTS){const f=validNum(value(p,'freight')),c=validNum(value(p,'cost'));out.push([p.number,p.supplierNumber||'',p.id,p.origin,p.status,p.category,value(p,'before'),value(p,'after'),priceModel(p).regular,priceModel(p).discount,priceModel(p).sale,value(p,'cost'),f===null?'':f,f===null||c===null?'':(c+f).toFixed(2),p.variants,p.confidence,value(p,'supplierSKU'),value(p,'notes'),value(p,'sourceUrl'),p.storeUrl||'',p.adminUrl,p.image])}download('zeratta_central_produtos_atualizada.csv','\ufeff'+out.map(row=>row.map(csvEncode).join(';')).join('\r\n'),'text/csv;charset=utf-8')}
@@ -632,5 +643,5 @@ $('export-csv').removeEventListener('click',priorExport);
 $('export-csv').addEventListener('click',exportCSV);
 render();
 </script>
-<script src="data/cj-sync.js?v=cj-20261119-removed2"></script>
+<script src="data/cj-sync.js?v=cj-20261130-sync1"></script>
 </body></html>
