@@ -48,3 +48,6 @@ A sincronização foi auditada contra as abas originais da planilha e a loja Sho
 A planilha é privada. O catálogo público não pode ler todas as abas automaticamente sem autorização OAuth/API. Para atualizar a base pelo painel, exporte os CSVs **Fall/Winter** e **Accs** e selecione os dois arquivos juntos; **Summer** é opcional. O importador bloqueia a publicação de uma única aba para evitar apagar registros das demais. Depois, publique no GitHub.
 
 O arquivo de dados atual é `data/products.js`; a lógica de importação múltipla fica em `data/cj-sync.js`. A interface sempre apresenta os três botões solicitados, desativando os links que ainda não têm correspondência verificada.
+
+
+Relatório detalhado da auditoria: [reports/sync-2026-11-30.md](reports/sync-2026-11-30.md).
