@@ -28,9 +28,9 @@ function cjUrlToItem(url,category,number){
   .replace(/\s+/g,' ').trim().replace(/\b[a-z]/g,x=>x.toUpperCase()).replace(/Men'S/g,"Men's");
  return {id,number,shopTitle:old?.shopTitle||fromSlug,before:old?.before||fromSlug,
   shopHandle:old?.shopHandle||'',storeUrl:old?.storeUrl||'',adminUrl:old?.adminUrl||'',sourceUrl:url,image:old?.image||'',
-  status:old?.status||'MINERADO',category,origin:old?.origin||'Novo',date:'2026-11-30',
-  price:null,priceMax:null,cost:null,variants:old?.variants??null,sourceOriginalNumbers:[],
-  supplierNumber:null,confidence:old?.confidence||'cj_link',issues:old?.issues||[],freight:old?.freight??null,
+  status:old?.status||'MINERADO',category,origin:old?.origin||'Novo',date:old?.date||'2026-11-30',
+  price:old?.price??null,priceMax:old?.priceMax??null,cost:old?.cost??null,variants:old?.variants??null,sourceOriginalNumbers:old?.sourceOriginalNumbers||[],
+  supplierNumber:old?.supplierNumber??null,confidence:old?.confidence||'cj_link',issues:old?.issues||[],freight:old?.freight??null,
   notes:old?.notes||'',supplierSKU:old?.supplierSKU||'',unitCostWorstVariant:old?.unitCostWorstVariant??null,
   shopifyPublishedPrice:old?.shopifyPublishedPrice??null,shopifyPublishedCompareAt:old?.shopifyPublishedCompareAt??null,
   originalShopifyPrice:old?.originalShopifyPrice??null,recommendedSale:old?.recommendedSale??null,
