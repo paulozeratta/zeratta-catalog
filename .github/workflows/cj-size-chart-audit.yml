@@ -5,10 +5,7 @@ on:
       limit:
         description: "Number of linked products (1 = test, 185 = full audit)"
         required: true
-        default: "1"
-  push:
-    branches: [main]
-    paths: ['.github/workflows/cj-size-chart-audit.yml']
+        default: "185"
 permissions:
   contents: read
 concurrency:
@@ -17,9 +14,9 @@ concurrency:
 jobs:
   audit:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 45
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Query CJ size charts (read only)
         env:
           CJ_API_KEY: ${{ secrets.CJ_API_KEY }}
@@ -83,14 +80,29 @@ jobs:
               if row["configured"]:
                   for name in ("baseVariantKey", "countries", "sizeParams", "paramUnits", "chartData"):
                       row[name] = d.get(name)
+              # A missing structured chart is not evidence that measurements are absent.
+              # Retrieve the public product description for manual validation.
+              if not row["configured"] and code == 200:
+                  time.sleep(1.1)
+                  details = call("product/query", params={"pid": pid}, token=token)
+                  dd = details.get("data") or {}
+                  row["detailCode"] = details.get("code")
+                  if isinstance(dd, dict) and details.get("code") == 200:
+                      desc = dd.get("description")
+                      if isinstance(desc, str):
+                          row["supplierDescriptionHtml"] = desc
+                          row["htmlTableCount"] = len(re.findall(r"<table\b", desc, re.I))
+                          row["imageCount"] = len(re.findall(r"<img\b", desc, re.I))
+                      row["supplierProductSku"] = dd.get("productSku")
+                      row["supplierPid"] = dd.get("pid")
               report.append(row)
-              print("PID", pid, "code", code, "configured", row["configured"])
+              print("PID", pid, "code", code, "configured", row["configured"], "detail", row.get("detailCode"), "HTML tables", row.get("htmlTableCount", 0), "images", row.get("imageCount", 0))
               if code in (1600001, 1600014, 16900500, 401, 403):
                   break
           Path("cj-size-chart-audit.json").write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
-          print("Queried:", len(report), "Configured:", sum(r["configured"] for r in report))
+          print("Queried:", len(report), "Configured:", sum(r["configured"] for r in report), "Descriptions retrieved:", sum(bool(r.get("supplierDescriptionHtml")) for r in report))
           PY
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v5
         with:
           name: cj-size-chart-audit
           path: cj-size-chart-audit.json
