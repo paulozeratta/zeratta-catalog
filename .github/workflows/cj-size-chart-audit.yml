@@ -1,0 +1,98 @@
+name: CJ Size Chart Audit
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Number of linked products (1 = test, 185 = full audit)"
+        required: true
+        default: "1"
+  push:
+    branches: [main]
+    paths: ['.github/workflows/cj-size-chart-audit.yml']
+permissions:
+  contents: read
+concurrency:
+  group: cj-size-chart-audit
+  cancel-in-progress: false
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Query CJ size charts (read only)
+        env:
+          CJ_API_KEY: ${{ secrets.CJ_API_KEY }}
+          AUDIT_LIMIT: ${{ inputs.limit || '1' }}
+        run: |
+          python3 - <<'PY'
+          import json, os, time, re, urllib.request, urllib.parse, urllib.error
+          from pathlib import Path
+          base = "https://developers.cjdropshipping.com/api2.0/v1/"
+          key = os.environ.pop("CJ_API_KEY", "")
+          if not key:
+              raise SystemExit("CJ_API_KEY is missing")
+          def call(path, params=None, payload=None, token=None):
+              url = base + path
+              if params:
+                  url += "?" + urllib.parse.urlencode(params)
+              headers = {"Content-Type": "application/json"}
+              if token:
+                  headers["CJ-Access-Token"] = token
+              req = urllib.request.Request(url, headers=headers, data=json.dumps(payload).encode() if payload is not None else None)
+              # Disable redirects so no authorization headers leave the official host.
+              class NoRedirect(urllib.request.HTTPRedirectHandler):
+                  def redirect_request(self, *args, **kwargs):
+                      return None
+              opener = urllib.request.build_opener(NoRedirect())
+              for attempt in range(3):
+                  try:
+                      with opener.open(req, timeout=30) as resp:
+                          result = json.load(resp)
+                  except urllib.error.HTTPError as exc:
+                      if exc.code == 429 and attempt < 2:
+                          time.sleep(5 * (attempt + 1))
+                          continue
+                      return {"code": exc.code, "result": False}
+                  except (OSError, ValueError):
+                      return {"code": "transport_error", "result": False}
+                  if result.get("code") == 1600200 and attempt < 2:
+                      time.sleep(5 * (attempt + 1))
+                      continue
+                  return result
+          auth = call("authentication/getAccessToken", payload={"apiKey": key})
+          token = (auth.get("data") or {}).get("accessToken")
+          del key, auth
+          if not token:
+              raise SystemExit("CJ authentication failed; verify API authorization and quota.")
+          print("CJ authentication succeeded.")
+          raw = Path("data/products.js").read_text(encoding="utf-8").strip()
+          products = json.loads(raw.split("=", 1)[1].rstrip(";"))
+          limit = max(1, min(185, int(os.environ.get("AUDIT_LIMIT") or "1")))
+          linked = [p for p in products if p.get("adminUrl") and p.get("status") == "ACTIVE"][:limit]
+          report = []
+          for p in linked:
+              pid = p["id"].removeprefix("cj-")
+              if not re.fullmatch(r"[A-Za-z0-9-]{1,200}", pid):
+                  continue
+              time.sleep(1.1)
+              response = call("product/sizeChart/query", params={"pid": pid}, token=token)
+              d = response.get("data") or {}
+              code = response.get("code")
+              row = {"pid": pid, "shopifyId": p["adminUrl"].rstrip("/").split("/")[-1], "title": p["shopTitle"], "sourceUrl": p["sourceUrl"], "code": code, "configured": d.get("configured") is True}
+              if row["configured"]:
+                  for name in ("baseVariantKey", "countries", "sizeParams", "paramUnits", "chartData"):
+                      row[name] = d.get(name)
+              report.append(row)
+              print("PID", pid, "code", code, "configured", row["configured"])
+              if code in (1600001, 1600014, 16900500, 401, 403):
+                  break
+          Path("cj-size-chart-audit.json").write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
+          print("Queried:", len(report), "Configured:", sum(r["configured"] for r in report))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cj-size-chart-audit
+          path: cj-size-chart-audit.json
+          retention-days: 7
+          if-no-files-found: error
