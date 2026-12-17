@@ -5099,14 +5099,16 @@
       "oldSeoDescription": null,
       "catalogSupplierTitle": null,
       "catalogSupplierUrl": null,
-      "newTitle": "Retro Polarized Square Sunglasses",
-      "newHandle": "mens-retro-polarized-square-sunglasses",
-      "newUrl": "https://zeratta.com/products/mens-retro-polarized-square-sunglasses",
-      "newSeoTitle": "Men's Retro Polarized Square Sunglasses | Zeratta",
-      "newSeoDescription": "Shop men's retro polarized square sunglasses at Zeratta. A retro square polycarbonate frame with polarized TAC lenses and UV400 rating.",
+      "newTitle": "Retro Square Sunglasses",
+      "newHandle": "mens-retro-square-sunglasses",
+      "newUrl": "https://zeratta.com/products/mens-retro-square-sunglasses",
+      "newSeoTitle": "Men's Retro Square Sunglasses | Zeratta",
+      "newSeoDescription": "Shop men's retro square sunglasses at Zeratta. A retro square frame with polarized and non-polarized lens options.",
       "redirectRequired": true,
       "migrationStatus": "VERIFIED",
-      "redirectStatus": "VERIFIED"
+      "redirectStatus": "VERIFIED",
+      "intermediateHandle": "mens-retro-polarized-square-sunglasses",
+      "intermediateRedirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15643970634016",
