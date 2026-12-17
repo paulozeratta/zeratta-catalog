@@ -29,12 +29,17 @@ jobs:
           set -eu
           mkdir -p public
           cp index.html public/index.html
+          cp historico-titulos.html public/historico-titulos.html
           mkdir -p public/precificacao
           cp precificacao/index.html public/precificacao/index.html
           mkdir -p public/data
           cp data/products.js data/pricing.json data/freights.json data/cj-sync.js public/data/
+          cp data/title-history-2026-12-07.json data/title-migration-2026-12-16.json public/data/
           touch public/.nojekyll
           test -s public/index.html
+          test -s public/historico-titulos.html
+          test -s public/data/title-history-2026-12-07.json
+          test -s public/data/title-migration-2026-12-16.json
           test -s public/precificacao/index.html
           test -s public/data/cj-sync.js
           test -s public/data/products.js
