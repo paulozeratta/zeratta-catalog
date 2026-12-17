@@ -3,7 +3,7 @@
   "shop": "zeratta.com",
   "source": "Shopify Admin API; CJ source titles where linked in data/products.js; immutable 2026-12-07 history preserved",
   "count": 244,
-  "stage": "PLANNED",
+  "stage": "VERIFIED",
   "products": [
     {
       "shopifyId": "15626488807712",
@@ -23,7 +23,8 @@
       "newSeoTitle": "Men's Hooded Pullover Tracksuit | Zeratta",
       "newSeoDescription": "Shop men's hooded pullover tracksuit at Zeratta. A coordinated long-sleeve hoodie and full-length pants for relaxed days and casual sportswear.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626490675488",
@@ -43,7 +44,8 @@
       "newSeoTitle": "Men's Waffle-Knit Half-Zip Hoodie | Zeratta",
       "newSeoDescription": "Shop men's waffle-knit half-zip hoodie at Zeratta. A textured waffle knit, relaxed fit and half-zip neckline for effortless layering.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626498113824",
@@ -63,7 +65,8 @@
       "newSeoTitle": "Men's Vintage Pocket Knit Hoodie | Zeratta",
       "newSeoDescription": "Shop men's vintage pocket knit hoodie at Zeratta. A relaxed knitted pullover with patch pockets and vintage-inspired styling.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626499260704",
@@ -83,7 +86,8 @@
       "newSeoTitle": "Men's Relaxed Plush Fleece Hoodie | Zeratta",
       "newSeoDescription": "Shop men's relaxed plush fleece hoodie at Zeratta. A plush fleece pullover with patch pockets and an easy silhouette for cooler days.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626502668576",
@@ -103,7 +107,8 @@
       "newSeoTitle": "Men's Relaxed Knit Pullover Hoodie | Zeratta",
       "newSeoDescription": "Shop men's relaxed knit pullover hoodie at Zeratta. A soft-looking knitted construction and easy fit for versatile everyday layering.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626513973536",
@@ -123,7 +128,8 @@
       "newSeoTitle": "Men's Essential Long-Sleeve Hoodie | Zeratta",
       "newSeoDescription": "Shop men's essential long-sleeve hoodie at Zeratta. A classic pullover silhouette with long sleeves for simple, everyday outfits.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626522427680",
@@ -143,7 +149,8 @@
       "newSeoTitle": "Men's Contrast-Stitch Hooded Cardigan | Zeratta",
       "newSeoDescription": "Shop men's contrast-stitch hooded cardigan at Zeratta. A relaxed cardigan silhouette with exposed stitching and practical patch pockets.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626524655904",
@@ -163,7 +170,8 @@
       "newSeoTitle": "Men's Heavyweight Two-Way Zip Hoodie | Zeratta",
       "newSeoDescription": "Shop men's heavyweight two-way zip hoodie at Zeratta. An extra-thick hooded layer with a double zipper and side pockets.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626525376800",
@@ -183,7 +191,8 @@
       "newSeoTitle": "Men's Embroidered Hooded Fleece Jacket | Zeratta",
       "newSeoDescription": "Shop men's embroidered hooded fleece jacket at Zeratta. A relaxed fleece jacket with embroidered styling, long sleeves and pocket detailing.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626526982432",
@@ -203,7 +212,8 @@
       "newSeoTitle": "Men's Leather-Look Slim Moto Jacket | Zeratta",
       "newSeoDescription": "Shop men's slim moto jacket at Zeratta. A fitted leather-look jacket with a clean biker silhouette for everyday styling.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626527637792",
@@ -223,7 +233,8 @@
       "newSeoTitle": "Men's Leather-Look Relaxed Mid-Length Jacket | Zeratta",
       "newSeoDescription": "Shop men's relaxed mid-length jacket at Zeratta. A leather-look exterior, relaxed proportions and polyester lining for transitional layering.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626528194848",
@@ -243,7 +254,8 @@
       "newSeoTitle": "Men's Embossed Plush Mid-Length Jacket | Zeratta",
       "newSeoDescription": "Shop men's embossed plush mid-length jacket at Zeratta. An embossed, plush-textured jacket with a straight mid-length silhouette.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626528620832",
@@ -263,7 +275,8 @@
       "newSeoTitle": "Men's Leather-Look Tailored Casual Jacket | Zeratta",
       "newSeoDescription": "Shop men's tailored casual jacket at Zeratta. A clean leather-look finish and business-casual styling for polished everyday outfits.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626532749600",
@@ -283,7 +296,8 @@
       "newSeoTitle": "Men's Leather-Look Rounded-Hem Stand-Collar Jacket | Zeratta",
       "newSeoDescription": "Shop men's rounded-hem stand-collar jacket at Zeratta. A slim leather-look jacket with a stand collar, shaped hem and side pockets.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626536911136",
@@ -303,7 +317,8 @@
       "newSeoTitle": "Men's Leather-Look Zip-Detail Slim Jacket | Zeratta",
       "newSeoDescription": "Shop men's zip-detail slim jacket at Zeratta. A streamlined leather-look silhouette with zipper details and a straight hem.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626538647840",
@@ -323,7 +338,8 @@
       "newSeoTitle": "Men's Leather-Look Curved-Hem Biker Jacket | Zeratta",
       "newSeoDescription": "Shop men's curved-hem biker jacket at Zeratta. A fitted stand-collar jacket with a leather-look exterior and curved hem.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626541826336",
@@ -343,7 +359,8 @@
       "newSeoTitle": "Men's Leather-Look Stand-Collar Moto Jacket | Zeratta",
       "newSeoDescription": "Shop men's stand-collar moto jacket at Zeratta. A slim biker-inspired jacket with a structured leather-look finish.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626543890720",
@@ -363,7 +380,8 @@
       "newSeoTitle": "Men's Leather-Look Minimalist Slim Jacket | Zeratta",
       "newSeoDescription": "Shop men's minimalist slim jacket at Zeratta. A clean leather-look jacket with a slim profile and understated street-style proportions.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626548871456",
@@ -383,7 +401,8 @@
       "newSeoTitle": "Men's Leather-Look Double-Breasted Lapel Biker Jacket | Zeratta",
       "newSeoDescription": "Shop men's double-breasted lapel biker jacket at Zeratta. A tailored leather-look jacket with a double-breasted silhouette and lapel collar.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626550575392",
@@ -403,7 +422,8 @@
       "newSeoTitle": "Men's Leather-Look Vintage Turn-Down Collar Jacket | Zeratta",
       "newSeoDescription": "Shop men's vintage turn-down collar jacket at Zeratta. A classic zip-front leather-look jacket with a turn-down collar and vintage-inspired character.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626554016032",
@@ -423,7 +443,8 @@
       "newSeoTitle": "Men's Leather-Look Classic Stand-Collar Biker Jacket | Zeratta",
       "newSeoDescription": "Shop men's classic stand-collar biker jacket at Zeratta. A regular-length leather-look jacket with a clean motorcycle-inspired silhouette.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626557292832",
@@ -443,7 +464,8 @@
       "newSeoTitle": "Men's Plush-Collar Vintage Jacket | Zeratta",
       "newSeoDescription": "Shop men's plush-collar vintage jacket at Zeratta. A vintage-inspired jacket with a plush-look lapel collar and understated patch pockets.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626558308640",
@@ -463,7 +485,8 @@
       "newSeoTitle": "Men's Suede-Effect Fleece Biker Jacket | Zeratta",
       "newSeoDescription": "Shop men's suede-effect fleece biker jacket at Zeratta. A relaxed jacket with a suede-effect finish, fleece construction and side pockets.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626559127840",
@@ -483,7 +506,8 @@
       "newSeoTitle": "Men's Leather-Look Two-Way Zip Hooded Jacket | Zeratta",
       "newSeoDescription": "Shop men's two-way zip hooded jacket at Zeratta. A lightweight hooded jacket with a two-way zipper and an easy urban silhouette.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626560504096",
@@ -503,7 +527,8 @@
       "newSeoTitle": "Men's Leather-Look Mid-Length Slim Zip Jacket | Zeratta",
       "newSeoDescription": "Shop men's mid-length slim zip jacket at Zeratta. A fitted leather-look jacket with a clean zip front and longer silhouette.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626562502944",
@@ -523,7 +548,8 @@
       "newSeoTitle": "Men's Leather-Look Slim Lapel Zip Biker Jacket | Zeratta",
       "newSeoDescription": "Shop men's slim lapel zip biker jacket at Zeratta. A fitted leather-look jacket with a lapel collar, straight hem and zip-front closure.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626565517600",
@@ -543,7 +569,8 @@
       "newSeoTitle": "Men's Leather-Look Hooded Zip-Pocket Jacket | Zeratta",
       "newSeoDescription": "Shop men's hooded zip-pocket jacket at Zeratta. A leather-look hooded jacket with zippered pockets and practical everyday styling.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626566074656",
@@ -563,7 +590,8 @@
       "newSeoTitle": "Men's Leather-Look Classic Hooded Moto Jacket | Zeratta",
       "newSeoDescription": "Shop men's classic hooded moto jacket at Zeratta. A structured leather-look hooded jacket for casual outerwear and easy layering.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626566893856",
@@ -583,7 +611,8 @@
       "newSeoTitle": "Men's Leather-Look Vintage Washed Zip Jacket | Zeratta",
       "newSeoDescription": "Shop men's vintage washed zip jacket at Zeratta. A fitted, vintage-inspired leather-look jacket with a washed finish and zip front.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626567483680",
@@ -603,7 +632,8 @@
       "newSeoTitle": "Men's Leather-Look Plush-Lined Stand-Collar Jacket | Zeratta",
       "newSeoDescription": "Shop men's plush-lined stand-collar jacket at Zeratta. A leather-look jacket combining a stand collar, zip closure and plush lining detail.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626568597792",
@@ -623,7 +653,8 @@
       "newSeoTitle": "Men's Leather-Look Stitched-Pocket Fleece-Lined Jacket | Zeratta",
       "newSeoDescription": "Shop men's stitched-pocket fleece-lined jacket at Zeratta. A fitted leather-look jacket with plush lining, stand collar and stitched pocket details.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626568892704",
@@ -643,7 +674,8 @@
       "newSeoTitle": "Men's Leather-Look Relaxed Hooded Fleece Jacket | Zeratta",
       "newSeoDescription": "Shop men's relaxed hooded fleece jacket at Zeratta. An easy zip-front leather-look jacket with a hood and relaxed silhouette.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626569154848",
@@ -663,7 +695,8 @@
       "newSeoTitle": "Men's Leather-Look Fitted Lapel Moto Jacket | Zeratta",
       "newSeoDescription": "Shop men's fitted lapel moto jacket at Zeratta. A vintage-inspired leather-look jacket with a fitted silhouette and lapel collar.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626569548064",
@@ -683,7 +716,8 @@
       "newSeoTitle": "Men's Leather-Look Essential Zip-Front Jacket | Zeratta",
       "newSeoDescription": "Shop men's essential zip-front jacket at Zeratta. A clean leather-look exterior and simple zip front for versatile casual outfits.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626569941280",
@@ -703,7 +737,8 @@
       "newSeoTitle": "Men's Leather-Look Mid-Length Zip-Pocket Moto Jacket | Zeratta",
       "newSeoDescription": "Shop men's mid-length zip-pocket moto jacket at Zeratta. A motorcycle-inspired jacket with stand collar, zip pockets and a longer silhouette.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626570531104",
@@ -723,7 +758,8 @@
       "newSeoTitle": "Men's Leather-Look Streamlined Stand-Collar Jacket | Zeratta",
       "newSeoDescription": "Shop men's streamlined stand-collar jacket at Zeratta. A fitted leather-look zip jacket with an understated stand collar.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626570629408",
@@ -743,7 +779,8 @@
       "newSeoTitle": "Men's Leather-Look Vintage Washed Plush-Lined Jacket | Zeratta",
       "newSeoDescription": "Shop men's vintage washed plush-lined jacket at Zeratta. A washed leather-look finish and plush lining bring character to a simple zip jacket.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626570891552",
@@ -763,7 +800,8 @@
       "newSeoTitle": "Men's Classic Leather-Look Jacket | Zeratta",
       "newSeoDescription": "Shop men's classic leather-look jacket at Zeratta. A clean, understated leather-look finish for everyday outfits and casual layering.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626571055392",
@@ -783,7 +821,8 @@
       "newSeoTitle": "Men's Leather-Look Vintage Fitted Stand-Collar Jacket | Zeratta",
       "newSeoDescription": "Shop men's vintage fitted stand-collar jacket at Zeratta. A vintage-inspired leather-look jacket with a fitted silhouette and zip front.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626571219232",
@@ -803,7 +842,8 @@
       "newSeoTitle": "Men's Recycled Leather Chunky Lace-Up Shoes | Zeratta",
       "newSeoDescription": "Shop men's recycled leather chunky lace-up shoes at Zeratta. A recycled leather upper, rounded toe and chunky rubber sole for workwear-inspired styling.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626571776288",
@@ -823,7 +863,8 @@
       "newSeoTitle": "Men's Relaxed Leather-Look Jacket | Zeratta",
       "newSeoDescription": "Shop men's relaxed leather-look jacket at Zeratta. A relaxed leather-look jacket with polyester lining and an easy everyday silhouette.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626571972896",
@@ -843,7 +884,8 @@
       "newSeoTitle": "Men's Pointed-Toe Dress Boots | Zeratta",
       "newSeoDescription": "Shop men's pointed-toe dress boots at Zeratta. An elegant pointed-toe boot with British-inspired styling for business and casual outfits.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626572202272",
@@ -863,7 +905,8 @@
       "newSeoTitle": "Men's Cowhide Leather Square-Toe Boots | Zeratta",
       "newSeoDescription": "Shop men's cowhide leather square-toe boots at Zeratta. A cowhide leather upper, pigskin lining and square toe with a chunky rubber heel.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626572497184",
@@ -883,7 +926,8 @@
       "newSeoTitle": "Men's Cowhide Leather Dress Boots | Zeratta",
       "newSeoDescription": "Shop men's cowhide leather dress boots at Zeratta. A round-toe cowhide leather boot with a color-coated finish and rubber sole.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626572726560",
@@ -903,7 +947,8 @@
       "newSeoTitle": "Men's Leather Ring-Harness Boots | Zeratta",
       "newSeoDescription": "Shop men's leather ring-harness boots at Zeratta. A low-shaft leather boot with ring detailing, round toe and low square heel.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626572923168",
@@ -923,7 +968,8 @@
       "newSeoTitle": "Men's Waxed Cowhide Work Boots | Zeratta",
       "newSeoDescription": "Shop men's waxed cowhide work boots at Zeratta. A waxed cowhide leather upper and rubber outsole bring vintage workwear character.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626573381920",
@@ -943,7 +989,8 @@
       "newSeoTitle": "Men's Vintage Stitched Leather Ankle Boots | Zeratta",
       "newSeoDescription": "Shop men's vintage stitched leather ankle boots at Zeratta. A leather upper, stitched detailing and rubber outsole in a short-boot silhouette.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626573840672",
@@ -963,7 +1010,8 @@
       "newSeoTitle": "Men's Western Slip-On Boots | Zeratta",
       "newSeoDescription": "Shop men's western slip-on boots at Zeratta. A Western-inspired silhouette with pigskin lining and a slip-on construction.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626574856480",
@@ -983,7 +1031,8 @@
       "newSeoTitle": "Men's Embossed Leather Combat Boots | Zeratta",
       "newSeoDescription": "Shop men's embossed leather combat boots at Zeratta. Cowhide leather, an embossed finish and a lace-up design with a flat rubber sole.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626575315232",
@@ -1003,7 +1052,8 @@
       "newSeoTitle": "Men's Split Leather High-Top Boots | Zeratta",
       "newSeoDescription": "Shop men's split leather high-top boots at Zeratta. A split cowhide upper, round toe and lace-up front with a thicker construction.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626584424736",
@@ -1023,7 +1073,8 @@
       "newSeoTitle": "Men's Pointed-Toe Brogue Ankle Boots | Zeratta",
       "newSeoDescription": "Shop men's pointed-toe brogue ankle boots at Zeratta. A pointed-toe silhouette with decorative stitching and a low rubber heel.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626584654112",
@@ -1043,7 +1094,8 @@
       "newSeoTitle": "Men's Embroidered Western Chelsea Boots | Zeratta",
       "newSeoDescription": "Shop men's embroidered western chelsea boots at Zeratta. A square-toe pull-on boot with Western-inspired embroidery and a chunky heel.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626584949024",
@@ -1063,7 +1115,8 @@
       "newSeoTitle": "Men's Frosted Lace-Up Desert Boots | Zeratta",
       "newSeoDescription": "Shop men's frosted lace-up desert boots at Zeratta. A frosted-effect upper, round toe and lace-up front with vintage desert boot styling.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626585243936",
@@ -1083,7 +1136,8 @@
       "newSeoTitle": "Men's Mid-Calf Slip-On Boots | Zeratta",
       "newSeoDescription": "Shop men's mid-calf slip-on boots at Zeratta. A mid-calf silhouette with a square heel and easy slip-on construction.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626585506080",
@@ -1103,7 +1157,8 @@
       "newSeoTitle": "Men's Mid-Calf Toe-Cap Boots | Zeratta",
       "newSeoDescription": "Shop men's mid-calf toe-cap boots at Zeratta. A mid-calf slip-on boot with a classic toe-cap silhouette.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626586161440",
@@ -1123,7 +1178,8 @@
       "newSeoTitle": "Men's British-Inspired Ankle Boots | Zeratta",
       "newSeoDescription": "Shop men's british-inspired ankle boots at Zeratta. An ankle-height British-inspired boot silhouette for modern business-casual dressing.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626586292512",
@@ -1143,7 +1199,8 @@
       "newSeoTitle": "Men's Pointed-Toe Microfiber Ankle Boots | Zeratta",
       "newSeoDescription": "Shop men's pointed-toe microfiber ankle boots at Zeratta. A microfiber upper with pointed toe, square heel and rubber outsole.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626586587424",
@@ -1163,7 +1220,8 @@
       "newSeoTitle": "Men's British-Style Mid-Top Boots | Zeratta",
       "newSeoDescription": "Shop men's british-style mid-top boots at Zeratta. A clean mid-top silhouette with a flat-profile rubber outsole.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626586816800",
@@ -1183,7 +1241,8 @@
       "newSeoTitle": "Men's Black Split Leather High-Top Boots | Zeratta",
       "newSeoDescription": "Shop men's black split leather high-top boots at Zeratta. A black split cowhide upper with a high-top silhouette and versatile styling.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626587242784",
@@ -1203,7 +1262,8 @@
       "newSeoTitle": "Men's Pointed-Toe Tall Boots | Zeratta",
       "newSeoDescription": "Shop men's pointed-toe tall boots at Zeratta. A tall pointed-toe boot with metal detailing and a rubber outsole.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626587799840",
@@ -1223,7 +1283,8 @@
       "newSeoTitle": "Men's Round-Toe Flat-Sole Boots | Zeratta",
       "newSeoDescription": "Shop men's round-toe flat-sole boots at Zeratta. A classic round-toe boot with a flat rubber outsole and PU insole.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626588160288",
@@ -1243,7 +1304,8 @@
       "newSeoTitle": "Men's Stitched Slip-On Ankle Boots | Zeratta",
       "newSeoDescription": "Shop men's stitched slip-on ankle boots at Zeratta. A low-shaft slip-on boot with stitched detailing, round toe and chunky heel.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626588324128",
@@ -1263,7 +1325,8 @@
       "newSeoTitle": "Men's Pigskin Suede Work Boots | Zeratta",
       "newSeoDescription": "Shop men's pigskin suede work boots at Zeratta. A pigskin suede upper, stitched detailing and a low wedge heel.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626588848416",
@@ -1283,7 +1346,8 @@
       "newSeoTitle": "Men's Retro Flat-Sole Work Boots | Zeratta",
       "newSeoDescription": "Shop men's retro flat-sole work boots at Zeratta. A low-shaft boot with stitched workwear detailing and a flat rubber sole.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626589176096",
@@ -1303,7 +1367,8 @@
       "newSeoTitle": "Men's Split Leather Lace-Up Boots | Zeratta",
       "newSeoDescription": "Shop men's split leather lace-up boots at Zeratta. A split cowhide upper, cloth lining and lace-up front in a mid-calf silhouette.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626590191904",
@@ -1323,7 +1388,8 @@
       "newSeoTitle": "Men's Wax-Effect Lace-Up Moto Boots | Zeratta",
       "newSeoDescription": "Shop men's wax-effect lace-up moto boots at Zeratta. A vintage-inspired wax-effect finish, round toe and lace-up construction.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626590388512",
@@ -1343,7 +1409,8 @@
       "newSeoTitle": "Men's Classic Lace-Up Dress Boots | Zeratta",
       "newSeoDescription": "Shop men's classic lace-up dress boots at Zeratta. A solid-color boot with classic lace-up styling for smart-casual and dress outfits.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626590748960",
@@ -1363,7 +1430,8 @@
       "newSeoTitle": "Men's Pigskin Suede Mid-Top Boots | Zeratta",
       "newSeoDescription": "Shop men's pigskin suede mid-top boots at Zeratta. A mid-height pigskin suede boot with lace-up closure and a chunky rubber heel.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626594124064",
@@ -1383,7 +1451,8 @@
       "newSeoTitle": "Men's Hooded Puffer Jacket with Adjustable Straps | Zeratta",
       "newSeoDescription": "Shop men's hooded puffer jacket with adjustable straps at Zeratta. A hooded padded jacket with adjustable straps and a regular-fit silhouette.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626594386208",
@@ -1403,7 +1472,8 @@
       "newSeoTitle": "Men's Classic Winter Puffer Jacket | Zeratta",
       "newSeoDescription": "Shop men's classic winter puffer jacket at Zeratta. A timeless winter puffer silhouette for layering during cooler weather.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626594418976",
@@ -1423,7 +1493,8 @@
       "newSeoTitle": "Men's Lightweight White Duck Down Puffer Jacket | Zeratta",
       "newSeoDescription": "Shop men's lightweight white duck down puffer jacket at Zeratta. A lightweight puffer with 90% white duck down filling as specified by the supplier.",
       "redirectRequired": false,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "UNCHANGED"
     },
     {
       "shopifyId": "15626596385056",
@@ -1443,7 +1514,8 @@
       "newSeoTitle": "Men's Relaxed Insulated Puffer Jacket | Zeratta",
       "newSeoDescription": "Shop men's relaxed insulated puffer jacket at Zeratta. A loose-fit puffer with polyester filling and a clean solid-color design.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626596483360",
@@ -1463,7 +1535,8 @@
       "newSeoTitle": "Men's Relaxed Side-Pocket Puffer Jacket | Zeratta",
       "newSeoDescription": "Shop men's relaxed side-pocket puffer jacket at Zeratta. A loose padded jacket with side pockets for casual cold-weather outfits.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626596942112",
@@ -1483,7 +1556,8 @@
       "newSeoTitle": "Men's Layered-Look Puffer Jacket | Zeratta",
       "newSeoDescription": "Shop men's layered-look puffer jacket at Zeratta. A loose-fit padded jacket with a layered two-piece look.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626597466400",
@@ -1503,7 +1577,8 @@
       "newSeoTitle": "Men's Oversized Hooded Puffer Jacket | Zeratta",
       "newSeoDescription": "Shop men's oversized hooded puffer jacket at Zeratta. A relaxed padded jacket with a hood and easy proportions for winter layering.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626597892384",
@@ -1523,7 +1598,8 @@
       "newSeoTitle": "Men's Extended-Size Padded Puffer Jacket | Zeratta",
       "newSeoDescription": "Shop men's extended-size padded puffer jacket at Zeratta. A thick padded jacket with zippered patch pockets and extended size options.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626598187296",
@@ -1543,7 +1619,8 @@
       "newSeoTitle": "Men's Relaxed Hooded Winter Puffer | Zeratta",
       "newSeoDescription": "Shop men's relaxed hooded winter puffer at Zeratta. A hooded padded jacket with a roomy fit for casual cold-weather layering.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626598875424",
@@ -1563,7 +1640,8 @@
       "newSeoTitle": "Men's Diagonal-Zip Hooded Puffer Jacket | Zeratta",
       "newSeoDescription": "Shop men's diagonal-zip hooded puffer jacket at Zeratta. A quilted puffer with an asymmetric zipper and attached hood.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626599366944",
@@ -1583,7 +1661,8 @@
       "newSeoTitle": "Men's Stand-Collar Padded Jacket | Zeratta",
       "newSeoDescription": "Shop men's stand-collar padded jacket at Zeratta. A padded jacket with a stand collar and relaxed silhouette.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626600284448",
@@ -1603,7 +1682,8 @@
       "newSeoTitle": "Men's Drawstring-Hood Quilted Puffer | Zeratta",
       "newSeoDescription": "Shop men's drawstring-hood quilted puffer at Zeratta. A quilted jacket with thick filling and an adjustable drawstring hood.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626600677664",
@@ -1623,7 +1703,8 @@
       "newSeoTitle": "Men's Relaxed Horizontal-Quilt Puffer Jacket | Zeratta",
       "newSeoDescription": "Shop men's relaxed horizontal-quilt puffer jacket at Zeratta. A stand-collar puffer with horizontal quilting and a relaxed fit.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626602479904",
@@ -1643,7 +1724,8 @@
       "newSeoTitle": "Men's Glossy Hooded Puffer Jacket | Zeratta",
       "newSeoDescription": "Shop men's glossy hooded puffer jacket at Zeratta. A glossy quilted shell, adjustable hood and snap-front zipper placket.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626602676512",
@@ -1663,7 +1745,8 @@
       "newSeoTitle": "Men's Extended-Size Casual Padded Jacket | Zeratta",
       "newSeoDescription": "Shop men's extended-size casual padded jacket at Zeratta. A loose-fit padded jacket with side-seam pockets and extended size options.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626603364640",
@@ -1683,7 +1766,8 @@
       "newSeoTitle": "Men's Baseball-Collar Padded Jacket | Zeratta",
       "newSeoDescription": "Shop men's baseball-collar padded jacket at Zeratta. A slim-fit padded jacket with a classic baseball collar.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626603725088",
@@ -1703,7 +1787,8 @@
       "newSeoTitle": "Men's Lightweight Hooded Jacket | Zeratta",
       "newSeoDescription": "Shop men's lightweight hooded jacket at Zeratta. A hooded layer designed for casual spring and autumn outfits.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626604478752",
@@ -1723,7 +1808,8 @@
       "newSeoTitle": "Men's Glossy Padded Jacket | Zeratta",
       "newSeoDescription": "Shop men's glossy padded jacket at Zeratta. A glossy-look padded jacket with a classic casual silhouette.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626604773664",
@@ -1743,7 +1829,8 @@
       "newSeoTitle": "Men's Square-Quilt Lapel Puffer Jacket | Zeratta",
       "newSeoDescription": "Shop men's square-quilt lapel puffer jacket at Zeratta. A relaxed lapel-collar jacket with square quilting and padded construction.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626605265184",
@@ -1763,7 +1850,8 @@
       "newSeoTitle": "Men's Textured High-Neck Half-Zip Sweater | Zeratta",
       "newSeoDescription": "Shop men's textured high-neck half-zip sweater at Zeratta. A polyester-blend knit with a textured finish and relaxed high-neck half-zip silhouette.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626605527328",
@@ -1783,7 +1871,8 @@
       "newSeoTitle": "Men's Relaxed Textured Knit Sweater | Zeratta",
       "newSeoDescription": "Shop men's relaxed textured knit sweater at Zeratta. A textured knit with a relaxed fit and classic long sleeves for everyday layering.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626605887776",
@@ -1803,7 +1892,8 @@
       "newSeoTitle": "Men's Everyday Relaxed Pullover Sweater | Zeratta",
       "newSeoDescription": "Shop men's everyday relaxed pullover sweater at Zeratta. A loose-fit long-sleeve pullover for effortless casual and transitional styling.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626606608672",
@@ -1823,7 +1913,8 @@
       "newSeoTitle": "Men's Viscose Slim Turtleneck Sweater | Zeratta",
       "newSeoDescription": "Shop men's viscose slim turtleneck sweater at Zeratta. A slim-fit viscose knit with a classic turtleneck for refined everyday layering.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626607558944",
@@ -1843,7 +1934,8 @@
       "newSeoTitle": "Men's Chunky Cable-Knit Crewneck Sweater | Zeratta",
       "newSeoDescription": "Shop men's chunky cable-knit crewneck sweater at Zeratta. An extra-thick cable knit with a relaxed crewneck silhouette for colder days.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626607952160",
@@ -1863,7 +1955,8 @@
       "newSeoTitle": "Men's Slim Fleece High-Neck Cardigan | Zeratta",
       "newSeoDescription": "Shop men's slim fleece high-neck cardigan at Zeratta. A slim fleece cardigan with a high neckline and comfortable long-sleeve construction.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626611163424",
@@ -1883,7 +1976,8 @@
       "newSeoTitle": "Men's Heavyweight Hooded Knit Sweater | Zeratta",
       "newSeoDescription": "Shop men's heavyweight hooded knit sweater at Zeratta. An extra-thick hooded knit with a loose fit for casual cold-weather layering.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626611654944",
@@ -1903,7 +1997,8 @@
       "newSeoTitle": "Men's Jacquard Turtleneck Sweater | Zeratta",
       "newSeoDescription": "Shop men's jacquard turtleneck sweater at Zeratta. A thickened jacquard knit with a relaxed turtleneck silhouette.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626614047008",
@@ -1923,7 +2018,8 @@
       "newSeoTitle": "Men's Garment-Washed Slim Knit Sweater | Zeratta",
       "newSeoDescription": "Shop men's garment-washed slim knit sweater at Zeratta. A slim long-sleeve knit with a garment-washed finish for easy layering.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626614636832",
@@ -1943,7 +2039,8 @@
       "newSeoTitle": "Men's Cotton Two-Way Zip Cardigan | Zeratta",
       "newSeoDescription": "Shop men's cotton two-way zip cardigan at Zeratta. A cotton knit cardigan with a double-zip front, high collar and relaxed fit.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626614898976",
@@ -1963,7 +2060,8 @@
       "newSeoTitle": "Men's Viscose Zip-Neck Polo Sweater | Zeratta",
       "newSeoDescription": "Shop men's viscose zip-neck polo sweater at Zeratta. A slim viscose knit with a polo collar and zip neckline.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626615062816",
@@ -1983,7 +2081,8 @@
       "newSeoTitle": "Men's Viscose-Blend Turtleneck Sweater | Zeratta",
       "newSeoDescription": "Shop men's viscose-blend turtleneck sweater at Zeratta. A viscose-blend knit with a classic turtleneck and refined slim silhouette.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626616045856",
@@ -2003,7 +2102,8 @@
       "newSeoTitle": "Men's Lightweight Knit Pullover Sweater | Zeratta",
       "newSeoDescription": "Shop men's lightweight knit pullover sweater at Zeratta. A lightweight long-sleeve knit for everyday layering and versatile outfits.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626616340768",
@@ -2023,7 +2123,8 @@
       "newSeoTitle": "Men's Lightweight Relaxed Crewneck Sweater | Zeratta",
       "newSeoDescription": "Shop men's lightweight relaxed crewneck sweater at Zeratta. A lightweight crewneck knit with a relaxed fit and pullover construction.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626616504608",
@@ -2043,7 +2144,8 @@
       "newSeoTitle": "Men's Relaxed V-Neck Knit Sweater | Zeratta",
       "newSeoDescription": "Shop men's relaxed v-neck knit sweater at Zeratta. An acrylic V-neck pullover with loose proportions for casual layering.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626617422112",
@@ -2063,7 +2165,8 @@
       "newSeoTitle": "Men's Solid-Color Viscose Turtleneck Sweater | Zeratta",
       "newSeoDescription": "Shop men's solid-color viscose turtleneck sweater at Zeratta. A slim viscose knit with a clean solid-color finish and classic turtleneck.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626617684256",
@@ -2083,7 +2186,8 @@
       "newSeoTitle": "Men's Asymmetric Stripe Short-Sleeve Sweater | Zeratta",
       "newSeoDescription": "Shop men's asymmetric stripe short-sleeve sweater at Zeratta. A slim short-sleeve knit with an asymmetric striped pattern.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626617848096",
@@ -2103,7 +2207,8 @@
       "newSeoTitle": "Men's Cotton-Blend Straight-Fit Sweater | Zeratta",
       "newSeoDescription": "Shop men's cotton-blend straight-fit sweater at Zeratta. A straightforward cotton-blend pullover with a clean straight-fit silhouette.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626618077472",
@@ -2123,7 +2228,8 @@
       "newSeoTitle": "Men's Jacquard Crewneck Sweater | Zeratta",
       "newSeoDescription": "Shop men's jacquard crewneck sweater at Zeratta. A long-sleeve jacquard knit with a classic crew neckline.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626618274080",
@@ -2143,7 +2249,8 @@
       "newSeoTitle": "Men's Relaxed Full-Zip Cardigan | Zeratta",
       "newSeoDescription": "Shop men's relaxed full-zip cardigan at Zeratta. A relaxed zip-front cardigan for everyday transitions and easy layering.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626618470688",
@@ -2163,7 +2270,8 @@
       "newSeoTitle": "Men's Slim High-Neck Fleece Sweater | Zeratta",
       "newSeoDescription": "Shop men's slim high-neck fleece sweater at Zeratta. A slim fleece pullover with a high neckline for versatile layering.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626618634528",
@@ -2183,7 +2291,8 @@
       "newSeoTitle": "Men's Heavyweight Relaxed Knit Sweater | Zeratta",
       "newSeoDescription": "Shop men's heavyweight relaxed knit sweater at Zeratta. An extra-thick solid-color knit with an easy pullover silhouette.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626618929440",
@@ -2203,7 +2312,8 @@
       "newSeoTitle": "Men's Chunky Cable-Knit Sweater | Zeratta",
       "newSeoDescription": "Shop men's chunky cable-knit sweater at Zeratta. A thick cable-knit pullover with a slim fit and multiple neckline options.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626622075168",
@@ -2223,7 +2333,8 @@
       "newSeoTitle": "Men's Camo-Detail Half-Zip Sweatshirt | Zeratta",
       "newSeoDescription": "Shop men's camo-detail half-zip sweatshirt at Zeratta. A relaxed half-zip layer with camouflage detailing and patch pockets.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626622861600",
@@ -2243,7 +2354,8 @@
       "newSeoTitle": "Men's Colorblock Performance-Style Hoodie | Zeratta",
       "newSeoDescription": "Shop men's colorblock performance-style hoodie at Zeratta. A relaxed colorblock hoodie in a polyester and spandex blend with practical pockets.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626626924832",
@@ -2263,7 +2375,8 @@
       "newSeoTitle": "Men's Plaid-Detail Zip Sweatshirt | Zeratta",
       "newSeoDescription": "Shop men's plaid-detail zip sweatshirt at Zeratta. A relaxed zip-front layer featuring plaid detailing and patch pockets.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626627416352",
@@ -2283,7 +2396,8 @@
       "newSeoTitle": "Men's Drop-Shoulder Zip-Neck Sweatshirt | Zeratta",
       "newSeoDescription": "Shop men's drop-shoulder zip-neck sweatshirt at Zeratta. A relaxed stand-collar sweatshirt with drop shoulders and a zip neckline.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626628923680",
@@ -2303,7 +2417,8 @@
       "newSeoTitle": "Men's Relaxed Stand-Collar Half-Zip Sweatshirt | Zeratta",
       "newSeoDescription": "Shop men's relaxed stand-collar half-zip sweatshirt at Zeratta. A loose-fit long-sleeve sweatshirt with a stand collar and half-zip neckline.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626629415200",
@@ -2323,7 +2438,8 @@
       "newSeoTitle": "Men's Patch-Pocket Fleece Half-Zip Sweatshirt | Zeratta",
       "newSeoDescription": "Shop men's patch-pocket fleece half-zip sweatshirt at Zeratta. A relaxed fleece half-zip with a stand collar and stitched patch pocket.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626629841184",
@@ -2343,7 +2459,8 @@
       "newSeoTitle": "Men's Micro-Grid Jacquard Half-Zip Sweatshirt | Zeratta",
       "newSeoDescription": "Shop men's micro-grid jacquard half-zip sweatshirt at Zeratta. A relaxed half-zip layer with a distinctive small-square jacquard texture.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626629972256",
@@ -2363,7 +2480,8 @@
       "newSeoTitle": "Men's Stand-Collar Fleece Half-Zip Sweatshirt | Zeratta",
       "newSeoDescription": "Shop men's stand-collar fleece half-zip sweatshirt at Zeratta. A loose-fit unhooded fleece sweatshirt with a stand collar and half-zip front.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626631414048",
@@ -2383,7 +2501,8 @@
       "newSeoTitle": "Men's Jacquard Pocket Sweatshirt | Zeratta",
       "newSeoDescription": "Shop men's jacquard pocket sweatshirt at Zeratta. A relaxed textured jacquard layer with practical patch pockets.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626631708960",
@@ -2403,7 +2522,8 @@
       "newSeoTitle": "Men's Slim Sport-Inspired Sweatshirt | Zeratta",
       "newSeoDescription": "Shop men's slim sport-inspired sweatshirt at Zeratta. A solid-color acrylic layer with a slim fit and understated sportswear styling.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626631872800",
@@ -2423,7 +2543,8 @@
       "newSeoTitle": "Men's Washed Cotton-Lined Half-Zip Hoodie | Zeratta",
       "newSeoDescription": "Shop men's washed cotton-lined half-zip hoodie at Zeratta. A washed half-zip hoodie with long sleeves and cotton lining.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626632200480",
@@ -2443,7 +2564,8 @@
       "newSeoTitle": "Men's Slim Jacquard Half-Zip Sweatshirt | Zeratta",
       "newSeoDescription": "Shop men's slim jacquard half-zip sweatshirt at Zeratta. A fitted sports-inspired half-zip layer with jacquard texture.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626632397088",
@@ -2463,7 +2585,8 @@
       "newSeoTitle": "Men's Zip-Pocket Fleece Half-Zip Sweatshirt | Zeratta",
       "newSeoDescription": "Shop men's zip-pocket fleece half-zip sweatshirt at Zeratta. A straight-fit fleece layer with a stand collar and zippered patch pocket.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626632692000",
@@ -2483,7 +2606,8 @@
       "newSeoTitle": "Men's Vintage Oversized Half-Zip Hoodie | Zeratta",
       "newSeoDescription": "Shop men's vintage oversized half-zip hoodie at Zeratta. An oversized hooded layer with vintage-inspired half-zip styling.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626632888608",
@@ -2503,7 +2627,8 @@
       "newSeoTitle": "Men's Printed Full-Zip Sweatshirt | Zeratta",
       "newSeoDescription": "Shop men's printed full-zip sweatshirt at Zeratta. A straight-fit unhooded sweatshirt with a printed design and zip front.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626646946080",
@@ -2523,7 +2648,8 @@
       "newSeoTitle": "Men's Cotton-Blend Relaxed Hoodie | Zeratta",
       "newSeoDescription": "Shop men's cotton-blend relaxed hoodie at Zeratta. A 65% cotton-blend hoodie with a loose fit for effortless casual styling.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626648125728",
@@ -2543,7 +2669,8 @@
       "newSeoTitle": "Men's Relaxed Jacquard Hoodie | Zeratta",
       "newSeoDescription": "Shop men's relaxed jacquard hoodie at Zeratta. A textured jacquard pullover with patch pockets and an easy relaxed fit.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626650419488",
@@ -2563,7 +2690,8 @@
       "newSeoTitle": "Men's Essential Solid-Color Hoodie | Zeratta",
       "newSeoDescription": "Shop men's essential solid-color hoodie at Zeratta. A straightforward solid-color hoodie designed for versatile casual outfits.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626653204768",
@@ -2583,7 +2711,8 @@
       "newSeoTitle": "Men's Classic Fleece Pullover Hoodie | Zeratta",
       "newSeoDescription": "Shop men's classic fleece pullover hoodie at Zeratta. A fleece hoodie with a timeless pullover silhouette for cooler days.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626654581024",
@@ -2603,7 +2732,8 @@
       "newSeoTitle": "Men's Classic Full-Zip Fleece Hoodie | Zeratta",
       "newSeoDescription": "Shop men's classic full-zip fleece hoodie at Zeratta. A fleece hoodie with a full zip and long sleeves for easy layering.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626655924512",
@@ -2623,7 +2753,8 @@
       "newSeoTitle": "Men's Casual Hooded Tracksuit | Zeratta",
       "newSeoDescription": "Shop men's casual hooded tracksuit at Zeratta. A two-piece hoodie and trouser set for coordinated casual sportswear.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626659791136",
@@ -2643,7 +2774,8 @@
       "newSeoTitle": "Men's Paneled Zip-Pocket Hoodie | Zeratta",
       "newSeoDescription": "Shop men's paneled zip-pocket hoodie at Zeratta. A lightweight relaxed hoodie with paneled construction and zippered patch pockets.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626675355936",
@@ -2663,7 +2795,8 @@
       "newSeoTitle": "Men's Relaxed Drop-Shoulder Hoodie | Zeratta",
       "newSeoDescription": "Shop men's relaxed drop-shoulder hoodie at Zeratta. A medium-weight pullover hoodie with dropped shoulders and a loose fit.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626677715232",
@@ -2683,7 +2816,8 @@
       "newSeoTitle": "Men's Lightweight Relaxed Pullover Hoodie | Zeratta",
       "newSeoDescription": "Shop men's lightweight relaxed pullover hoodie at Zeratta. A lightweight unlined hoodie with long sleeves and easy proportions.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626685710624",
@@ -2703,7 +2837,8 @@
       "newSeoTitle": "Men's Extra-Thick Fleece Pullover Hoodie | Zeratta",
       "newSeoDescription": "Shop men's extra-thick fleece pullover hoodie at Zeratta. An extra-thick fleece hoodie with a classic pullover design for colder days.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626692493600",
@@ -2723,7 +2858,8 @@
       "newSeoTitle": "Men's Casual Statement Hoodie | Zeratta",
       "newSeoDescription": "Shop men's casual statement hoodie at Zeratta. A casual pullover-style hooded layer for relaxed everyday outfits.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15626701570336",
@@ -2743,7 +2879,8 @@
       "newSeoTitle": "Men's Plush Full-Zip Hoodie | Zeratta",
       "newSeoDescription": "Shop men's plush full-zip hoodie at Zeratta. A plush straight-fit hoodie with full zip, ribbed hem and patch pockets.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15627719835936",
@@ -2763,7 +2900,8 @@
       "newSeoTitle": "Men's Classic Cowhide Leather Boots | Zeratta",
       "newSeoDescription": "Shop men's classic cowhide leather boots at Zeratta. A first-layer cowhide leather upper with a low heel for timeless boot styling.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15627719999776",
@@ -2783,7 +2921,8 @@
       "newSeoTitle": "Men's Vintage Cowhide Lace-Up Boots | Zeratta",
       "newSeoDescription": "Shop men's vintage cowhide lace-up boots at Zeratta. A mid-height cowhide leather boot with rubber outsole and a classic lace-up front.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15627720360224",
@@ -2803,7 +2942,8 @@
       "newSeoTitle": "Men's Vintage Mid-Calf Panel Boots | Zeratta",
       "newSeoDescription": "Shop men's vintage mid-calf panel boots at Zeratta. A stitched-panel mid-calf boot with rubber outsole and low wedge heel.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15627720491296",
@@ -2823,7 +2963,8 @@
       "newSeoTitle": "Men's Pointed-Toe Elastic-Side Chelsea Boots | Zeratta",
       "newSeoDescription": "Shop men's pointed-toe elastic-side chelsea boots at Zeratta. A pointed-toe boot with elastic side panels and a low rubber heel.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15627720589600",
@@ -2843,7 +2984,8 @@
       "newSeoTitle": "Men's Recycled Leather Side-Zip Boots | Zeratta",
       "newSeoDescription": "Shop men's recycled leather side-zip boots at Zeratta. A recycled leather upper, round toe and side zipper for refined everyday styling.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15627721048352",
@@ -2863,7 +3005,8 @@
       "newSeoTitle": "Men's Cowhide Pointed-Toe Mid-Calf Boots | Zeratta",
       "newSeoDescription": "Shop men's cowhide pointed-toe mid-calf boots at Zeratta. A cowhide leather slip-on boot with pointed toe and low square heel.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15627721310496",
@@ -2883,7 +3026,8 @@
       "newSeoTitle": "Men's Stitched Round-Toe Ankle Boots | Zeratta",
       "newSeoDescription": "Shop men's stitched round-toe ankle boots at Zeratta. A round-toe ankle boot with stitched detailing and a rubber outsole.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15627721670944",
@@ -2903,7 +3047,8 @@
       "newSeoTitle": "Men's Cowhide Leather Slip-On Boots | Zeratta",
       "newSeoDescription": "Shop men's cowhide leather slip-on boots at Zeratta. A first-layer cowhide upper with a rounded toe and a slip-on design.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15627721998624",
@@ -2923,7 +3068,8 @@
       "newSeoTitle": "Men's Cowhide Waxed-Lace Boots | Zeratta",
       "newSeoDescription": "Shop men's cowhide waxed-lace boots at Zeratta. A cowhide leather boot with waxed cotton laces, metal eyelets and rubber outsole.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15627722490144",
@@ -2943,7 +3089,8 @@
       "newSeoTitle": "Men's Microfiber Wedge-Sole Work Boots | Zeratta",
       "newSeoDescription": "Shop men's microfiber wedge-sole work boots at Zeratta. A lacquered microfiber upper with a wedge sole and stitched detailing.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15627722981664",
@@ -2963,7 +3110,8 @@
       "newSeoTitle": "Men's Glossy Pointed-Toe Chelsea Boots | Zeratta",
       "newSeoDescription": "Shop men's glossy pointed-toe chelsea boots at Zeratta. A glossy patent-style finish with pointed toe and a low slip-on silhouette.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15627725865248",
@@ -2983,7 +3131,8 @@
       "newSeoTitle": "Men's Frosted Pointed-Toe Ankle Boots | Zeratta",
       "newSeoDescription": "Shop men's frosted pointed-toe ankle boots at Zeratta. A frosted-look pointed-toe boot with a rubber sole and synthetic lining.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15627726061856",
@@ -3003,7 +3152,8 @@
       "newSeoTitle": "Men's Cowhide Pointed-Toe Wedge Boots | Zeratta",
       "newSeoDescription": "Shop men's cowhide pointed-toe wedge boots at Zeratta. A color-treated cowhide upper, pointed toe and wedge heel in a low-shaft silhouette.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15627726520608",
@@ -3023,7 +3173,8 @@
       "newSeoTitle": "Men's Microfiber Pointed-Toe Zip Boots | Zeratta",
       "newSeoDescription": "Shop men's microfiber pointed-toe zip boots at Zeratta. A pointed-toe microfiber boot with a zip closure and British-inspired styling.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15627727044896",
@@ -3043,7 +3194,8 @@
       "newSeoTitle": "Men's Buffed-Finish Dress Boots | Zeratta",
       "newSeoDescription": "Shop men's buffed-finish dress boots at Zeratta. A refined buffed-look finish and low heel for business-casual outfits.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15627727372576",
@@ -3063,7 +3215,8 @@
       "newSeoTitle": "Men's Round-Toe Side-Zip Chelsea Boots | Zeratta",
       "newSeoDescription": "Shop men's round-toe side-zip chelsea boots at Zeratta. A round-toe Chelsea-style boot with a side zipper and low heel.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15627728060704",
@@ -3083,7 +3236,8 @@
       "newSeoTitle": "Men's Vintage Chunky-Heel Lace-Up Boots | Zeratta",
       "newSeoDescription": "Shop men's vintage chunky-heel lace-up boots at Zeratta. A round-toe lace-up boot with cotton lining and a chunky heel.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15627728388384",
@@ -3103,7 +3257,8 @@
       "newSeoTitle": "Men's British-Style Chunky Lace-Up Boots | Zeratta",
       "newSeoDescription": "Shop men's british-style chunky lace-up boots at Zeratta. A round-toe boot featuring lace-up closure, rubber outsole and a chunky heel.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15627728552224",
@@ -3123,7 +3278,8 @@
       "newSeoTitle": "Men's Wax-Effect Casual Ankle Boots | Zeratta",
       "newSeoDescription": "Shop men's wax-effect casual ankle boots at Zeratta. A wax-effect upper with a low rubber heel for versatile everyday styling.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15627728650528",
@@ -3143,7 +3299,8 @@
       "newSeoTitle": "Men's Split Leather Pointed-Toe Ankle Boots | Zeratta",
       "newSeoDescription": "Shop men's split leather pointed-toe ankle boots at Zeratta. A split cowhide upper with stitched detailing, pointed toe and cotton lining.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15640669159712",
@@ -3163,7 +3320,8 @@
       "newSeoTitle": "Men's Heavyweight Acrylic Knit Sweater | Zeratta",
       "newSeoDescription": "Shop men's heavyweight acrylic knit sweater at Zeratta. A thickened acrylic pullover with versatile color options for everyday layering.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15640675909920",
@@ -3183,7 +3341,8 @@
       "newSeoTitle": "Men's Striped Half-Zip Polo Sweater | Zeratta",
       "newSeoDescription": "Shop men's striped half-zip polo sweater at Zeratta. A slim striped knit with a polo collar, half-zip neckline and long sleeves.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15640679514400",
@@ -3203,7 +3362,8 @@
       "newSeoTitle": "Men's Ribbed Slim Turtleneck Sweater | Zeratta",
       "newSeoDescription": "Shop men's ribbed slim turtleneck sweater at Zeratta. A ribbed knit with a fitted turtleneck silhouette and classic long sleeves.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15640698356000",
@@ -3223,7 +3383,8 @@
       "newSeoTitle": "Men's Relaxed Chunky Knit Sweater | Zeratta",
       "newSeoDescription": "Shop men's relaxed chunky knit sweater at Zeratta. A chunky-style knit with a loose fit and clean pullover silhouette.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15640700879136",
@@ -3243,7 +3404,8 @@
       "newSeoTitle": "Men's Business-Casual Slim Knit Sweater | Zeratta",
       "newSeoDescription": "Shop men's business-casual slim knit sweater at Zeratta. A streamlined long-sleeve pullover for smart-casual outfits.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15640721359136",
@@ -3263,7 +3425,8 @@
       "newSeoTitle": "Men's Slim Mock-Neck Knit Sweater | Zeratta",
       "newSeoDescription": "Shop men's slim mock-neck knit sweater at Zeratta. A thickened slim-fit knit with a semi-high neckline for everyday layering.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15640724603168",
@@ -3283,7 +3446,8 @@
       "newSeoTitle": "Men's Relaxed V-Neck Cardigan | Zeratta",
       "newSeoDescription": "Shop men's relaxed v-neck cardigan at Zeratta. A loose-fit V-neck cardigan with long sleeves and versatile layering proportions.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15640736039200",
@@ -3303,7 +3467,8 @@
       "newSeoTitle": "Men's Jacquard Lapel Knit Sweater | Zeratta",
       "newSeoDescription": "Shop men's jacquard lapel knit sweater at Zeratta. An acrylic knit with jacquard detailing, lapel neckline and slim fit.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15640741675296",
@@ -3323,7 +3488,8 @@
       "newSeoTitle": "Men's Slim Jacquard Crewneck Sweater | Zeratta",
       "newSeoDescription": "Shop men's slim jacquard crewneck sweater at Zeratta. A slim-fit jacquard knit with a crew neckline and classic long sleeves.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15640743969056",
@@ -3343,7 +3509,8 @@
       "newSeoTitle": "Men's Lightweight Short-Sleeve Polo Knit | Zeratta",
       "newSeoDescription": "Shop men's lightweight short-sleeve polo knit at Zeratta. A lightweight short-sleeve knit with a lapel neckline and preppy-inspired silhouette.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15640747082016",
@@ -3363,7 +3530,8 @@
       "newSeoTitle": "Men's Stand-Collar Pocket Knit Sweater | Zeratta",
       "newSeoDescription": "Shop men's stand-collar pocket knit sweater at Zeratta. A loose-fit knit with stand collar and stitched patch pocket.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15640753275168",
@@ -3383,7 +3551,8 @@
       "newSeoTitle": "Men's Layering Turtleneck Sweater | Zeratta",
       "newSeoDescription": "Shop men's layering turtleneck sweater at Zeratta. A straightforward long-sleeve turtleneck pullover for refined layered outfits.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15640754946336",
@@ -3403,7 +3572,8 @@
       "newSeoTitle": "Men's Relaxed Stand-Collar Cardigan | Zeratta",
       "newSeoDescription": "Shop men's relaxed stand-collar cardigan at Zeratta. A loose-fit stand-collar cardigan with classic long sleeves and regular thickness.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15640756879648",
@@ -3423,7 +3593,8 @@
       "newSeoTitle": "Men's Mandarin-Collar Knit Sweater | Zeratta",
       "newSeoDescription": "Shop men's mandarin-collar knit sweater at Zeratta. A slim knit pullover with Mandarin-style collar and long sleeves.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15640759402784",
@@ -3443,7 +3614,8 @@
       "newSeoTitle": "Men's Extended-Size Zip Mock-Neck Sweater | Zeratta",
       "newSeoDescription": "Shop men's extended-size zip mock-neck sweater at Zeratta. A mock-neck pullover with zipper detailing and extended size options.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15640762745120",
@@ -3463,7 +3635,8 @@
       "newSeoTitle": "Men's Layered-Look Fleece Knit Sweater | Zeratta",
       "newSeoDescription": "Shop men's layered-look fleece knit sweater at Zeratta. A fine-yarn fleece knit with a mock two-piece design and long sleeves.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15640764449056",
@@ -3483,7 +3656,8 @@
       "newSeoTitle": "Men's Vertical-Rib Viscose Turtleneck Sweater | Zeratta",
       "newSeoDescription": "Shop men's vertical-rib viscose turtleneck sweater at Zeratta. A slim viscose turtleneck with vertical stripe texture and long sleeves.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15640767889696",
@@ -3503,7 +3677,8 @@
       "newSeoTitle": "Men's Acrylic Slim Crewneck Sweater | Zeratta",
       "newSeoDescription": "Shop men's acrylic slim crewneck sweater at Zeratta. A slim acrylic crewneck knit with classic long sleeves for everyday outfits.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15640770085152",
@@ -3523,7 +3698,8 @@
       "newSeoTitle": "Men's Relaxed Half-Zip Sweater | Zeratta",
       "newSeoDescription": "Shop men's relaxed half-zip sweater at Zeratta. A relaxed long-sleeve knit with a half-zip neckline for versatile layering.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15640772935968",
@@ -3543,7 +3719,8 @@
       "newSeoTitle": "Men's Slim Zip High-Neck Sweater | Zeratta",
       "newSeoDescription": "Shop men's slim zip high-neck sweater at Zeratta. A slim-fit knit with a high neckline and zip detail.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15640774377760",
@@ -3563,7 +3740,8 @@
       "newSeoTitle": "Men's Corduroy Full-Zip Mock-Neck Sweater | Zeratta",
       "newSeoDescription": "Shop men's corduroy full-zip mock-neck sweater at Zeratta. A loose-fit corduroy knit layer with full zip, mock neck and patch pockets.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15640788566304",
@@ -3583,7 +3761,8 @@
       "newSeoTitle": "Men's Cable-Knit V-Neck Sweater | Zeratta",
       "newSeoDescription": "Shop men's cable-knit v-neck sweater at Zeratta. A slim acrylic cable-knit pullover with a classic V-neckline.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15640998150432",
@@ -3603,7 +3782,8 @@
       "newSeoTitle": "Men's Fluffy Fleece Pullover Hoodie | Zeratta",
       "newSeoDescription": "Shop men's fluffy fleece pullover hoodie at Zeratta. A fluffy fleece pullover hoodie with long sleeves for relaxed cold-weather outfits.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15641032261920",
@@ -3623,7 +3803,8 @@
       "newSeoTitle": "Men's Herringbone Jacquard Hoodie | Zeratta",
       "newSeoDescription": "Shop men's herringbone jacquard hoodie at Zeratta. A distinctive herringbone jacquard texture on a classic pullover silhouette.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15641037865248",
@@ -3643,7 +3824,8 @@
       "newSeoTitle": "Men's Jacquard Half-Zip Hoodie | Zeratta",
       "newSeoDescription": "Shop men's jacquard half-zip hoodie at Zeratta. A textured jacquard hoodie with a half-zip front and unlined construction.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15641041469728",
@@ -3663,7 +3845,8 @@
       "newSeoTitle": "Men's Relaxed Everyday Pullover Hoodie | Zeratta",
       "newSeoDescription": "Shop men's relaxed everyday pullover hoodie at Zeratta. An unlined solid-color hoodie with a loose fit and regular fabric thickness.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15641044680992",
@@ -3683,7 +3866,8 @@
       "newSeoTitle": "Men's Relaxed Corduroy Hoodie | Zeratta",
       "newSeoDescription": "Shop men's relaxed corduroy hoodie at Zeratta. A corduroy pullover with relaxed proportions and long sleeves.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15641046155552",
@@ -3703,7 +3887,8 @@
       "newSeoTitle": "Men's Heavyweight Full-Zip Fleece Hoodie | Zeratta",
       "newSeoDescription": "Shop men's heavyweight full-zip fleece hoodie at Zeratta. An extra-thick relaxed fleece hoodie with a full zip and side pockets.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15643639120160",
@@ -3723,7 +3908,8 @@
       "newSeoTitle": "Men's Slim Textured Wallet | Zeratta",
       "newSeoDescription": "Shop men's slim textured wallet at Zeratta. A slim textured wallet with dedicated card and banknote compartments.",
       "redirectRequired": false,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "UNCHANGED"
     },
     {
       "shopifyId": "15643716911392",
@@ -3743,7 +3929,8 @@
       "newSeoTitle": "Men's Cowhide Textured Ratchet Belt | Zeratta",
       "newSeoDescription": "Shop men's cowhide textured ratchet belt at Zeratta. A 3.5 cm cowhide belt with a rectangular automatic buckle and textured styling.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15643725627680",
@@ -3763,7 +3950,8 @@
       "newSeoTitle": "Men's Grained Cowhide Ratchet Belt | Zeratta",
       "newSeoDescription": "Shop men's grained cowhide ratchet belt at Zeratta. A first-layer cowhide belt with grained finish and an automatic alloy buckle.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15643732443424",
@@ -3783,7 +3971,8 @@
       "newSeoTitle": "Men's Full-Grain Leather Brushed-Buckle Belt | Zeratta",
       "newSeoDescription": "Shop men's full-grain leather brushed-buckle belt at Zeratta. A full-grain cowhide belt with a brushed black automatic alloy buckle.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15643740504352",
@@ -3803,7 +3992,8 @@
       "newSeoTitle": "Men's Cowhide Ribbed-Buckle Belt | Zeratta",
       "newSeoDescription": "Shop men's cowhide ribbed-buckle belt at Zeratta. A cowhide belt with a ribbed rectangular metal automatic buckle.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15643742732576",
@@ -3823,7 +4013,8 @@
       "newSeoTitle": "Men's Oversized Square-Frame Sunglasses | Zeratta",
       "newSeoDescription": "Shop men's oversized square-frame sunglasses at Zeratta. An oversized square silhouette with metal hinges and multiple frame and lens colors.",
       "redirectRequired": false,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "UNCHANGED"
     },
     {
       "shopifyId": "15643747680544",
@@ -3843,7 +4034,8 @@
       "newSeoTitle": "Men's Polarized Metal Sport Sunglasses | Zeratta",
       "newSeoDescription": "Shop men's polarized metal sport sunglasses at Zeratta. Metal-frame sunglasses with polarized TAC lenses and sport-inspired styling.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15643750072608",
@@ -3863,7 +4055,8 @@
       "newSeoTitle": "Men's Flat-Top Metal Sunglasses | Zeratta",
       "newSeoDescription": "Shop men's flat-top metal sunglasses at Zeratta. A statement flat-top metal frame with polycarbonate lenses and multiple tint options.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15643752038688",
@@ -3883,7 +4076,8 @@
       "newSeoTitle": "Men's Slim Polarized Square Sunglasses | Zeratta",
       "newSeoDescription": "Shop men's slim polarized square sunglasses at Zeratta. A slim metal square frame with polarized TAC lenses and UV400 rating.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15643756003616",
@@ -3903,7 +4097,8 @@
       "newSeoTitle": "Men's Round Alloy Sunglasses | Zeratta",
       "newSeoDescription": "Shop men's round alloy sunglasses at Zeratta. A round alloy frame with polycarbonate lenses and UV400 rating.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15643758002464",
@@ -3923,7 +4118,8 @@
       "newSeoTitle": "Men's Angular Rimless Sunglasses | Zeratta",
       "newSeoDescription": "Shop men's angular rimless sunglasses at Zeratta. An angular quadrilateral rimless silhouette with multiple lens tint options.",
       "redirectRequired": false,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "UNCHANGED"
     },
     {
       "shopifyId": "15643760066848",
@@ -3943,7 +4139,8 @@
       "newSeoTitle": "Men's Compact Rimless Sunglasses | Zeratta",
       "newSeoDescription": "Shop men's compact rimless sunglasses at Zeratta. A compact rimless silhouette with versatile lens color options.",
       "redirectRequired": false,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "UNCHANGED"
     },
     {
       "shopifyId": "15643762589984",
@@ -3963,7 +4160,8 @@
       "newSeoTitle": "Men's Sport-Inspired Metal Sunglasses | Zeratta",
       "newSeoDescription": "Shop men's sport-inspired metal sunglasses at Zeratta. A full metal frame with non-polarized lenses and UV400 rating.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15643764752672",
@@ -3983,7 +4181,8 @@
       "newSeoTitle": "Men's Gradient-Lens Rimless Sunglasses | Zeratta",
       "newSeoDescription": "Shop men's gradient-lens rimless sunglasses at Zeratta. A rimless silhouette featuring polycarbonate lenses and gradient tint options.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15643765965088",
@@ -4003,7 +4202,8 @@
       "newSeoTitle": "Men's Modern Square-Frame Sunglasses | Zeratta",
       "newSeoDescription": "Shop men's modern square-frame sunglasses at Zeratta. A contemporary square silhouette designed to complement everyday outfits.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15643768750368",
@@ -4023,7 +4223,8 @@
       "newSeoTitle": "Men's Half-Frame Sunglasses | Zeratta",
       "newSeoDescription": "Shop men's half-frame sunglasses at Zeratta. A classic half-frame silhouette in multiple frame finishes and lens tints.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15643770454304",
@@ -4043,7 +4244,8 @@
       "newSeoTitle": "Men's Polarized Double-Bridge Square Sunglasses | Zeratta",
       "newSeoDescription": "Shop men's polarized double-bridge square sunglasses at Zeratta. A square frame with a double bridge and polarized lenses.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15643772223776",
@@ -4063,7 +4265,8 @@
       "newSeoTitle": "Men's UV400 Geometric Metal Sunglasses | Zeratta",
       "newSeoDescription": "Shop men's uv400 geometric metal sunglasses at Zeratta. A geometric metal-frame silhouette with UV400 rating and varied lens colors.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15643774255392",
@@ -4083,7 +4286,8 @@
       "newSeoTitle": "Men's Classic Aviator-Style Sunglasses | Zeratta",
       "newSeoDescription": "Shop men's classic aviator-style sunglasses at Zeratta. An aviator-inspired silhouette with gold-tone frame styling and multiple lens tints.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15643777990944",
@@ -4103,7 +4307,8 @@
       "newSeoTitle": "Men's Vintage Square Aviator Sunglasses | Zeratta",
       "newSeoDescription": "Shop men's vintage square aviator sunglasses at Zeratta. A square aviator-inspired metal frame with UV400 rating and varied lens tints.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15643779957024",
@@ -4123,7 +4328,8 @@
       "newSeoTitle": "Men's Retro Rounded-Square Sunglasses | Zeratta",
       "newSeoDescription": "Shop men's retro rounded-square sunglasses at Zeratta. A retro rounded-square silhouette featuring resin lenses.",
       "redirectRequired": false,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "UNCHANGED"
     },
     {
       "shopifyId": "15643781923104",
@@ -4143,7 +4349,8 @@
       "newSeoTitle": "Men's Lightweight Round Sunglasses | Zeratta",
       "newSeoDescription": "Shop men's lightweight round sunglasses at Zeratta. A lightweight plastic-and-metal round frame with polycarbonate lenses and UV400 rating.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15643783758112",
@@ -4163,7 +4370,8 @@
       "newSeoTitle": "Men's Angular Shield Sunglasses | Zeratta",
       "newSeoDescription": "Shop men's angular shield sunglasses at Zeratta. An angular shield-style metal frame with resin lenses.",
       "redirectRequired": false,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "UNCHANGED"
     },
     {
       "shopifyId": "15643786182944",
@@ -4183,7 +4391,8 @@
       "newSeoTitle": "Men's Polarized Rounded-Frame Sunglasses | Zeratta",
       "newSeoDescription": "Shop men's polarized rounded-frame sunglasses at Zeratta. A polycarbonate frame with polarized TAC lenses and UV400 rating.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15643788050720",
@@ -4203,7 +4412,8 @@
       "newSeoTitle": "Men's Cowhide Leather Fold-Over Snap Wallet | Zeratta",
       "newSeoDescription": "Shop men's cowhide leather fold-over snap wallet at Zeratta. A first-layer cowhide wallet with nine card slots, bill compartment and snap closure.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15643790410016",
@@ -4223,7 +4433,8 @@
       "newSeoTitle": "Men's Classic Horizontal Trifold Wallet | Zeratta",
       "newSeoDescription": "Shop men's classic horizontal trifold wallet at Zeratta. A horizontal trifold wallet with card, bill and coin compartments.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15643792965920",
@@ -4243,7 +4454,8 @@
       "newSeoTitle": "Men's Vintage Zip-and-Snap Wallet | Zeratta",
       "newSeoDescription": "Shop men's vintage zip-and-snap wallet at Zeratta. A vintage-inspired wallet with zip and snap closures, plus card and cash compartments.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15643794800928",
@@ -4263,7 +4475,8 @@
       "newSeoTitle": "Men's Compact Zipper Wallet | Zeratta",
       "newSeoDescription": "Shop men's compact zipper wallet at Zeratta. A compact wallet with card, bill, ID and coin compartments.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15643797094688",
@@ -4283,7 +4496,8 @@
       "newSeoTitle": "Men's Matte Envelope Wallet | Zeratta",
       "newSeoDescription": "Shop men's matte envelope wallet at Zeratta. A matte-finish wallet with an envelope detail, card slots and zippered pockets.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15643799224608",
@@ -4303,7 +4517,8 @@
       "newSeoTitle": "Men's Diagonal-Texture Card Wallet | Zeratta",
       "newSeoDescription": "Shop men's diagonal-texture card wallet at Zeratta. A diagonal-texture wallet with two bill compartments, three card slots and a zip pocket.",
       "redirectRequired": false,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "UNCHANGED"
     },
     {
       "shopifyId": "15643801747744",
@@ -4323,7 +4538,8 @@
       "newSeoTitle": "Men's Classic Accent Bifold Wallet | Zeratta",
       "newSeoDescription": "Shop men's classic accent bifold wallet at Zeratta. A bifold wallet with accent styling and a compact 11.5 cm profile.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15643803386144",
@@ -4343,7 +4559,8 @@
       "newSeoTitle": "Men's Retro Multi-Card Zip Wallet | Zeratta",
       "newSeoDescription": "Shop men's retro multi-card zip wallet at Zeratta. A retro-inspired wallet with card slots, bill compartment and zippered storage.",
       "redirectRequired": false,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "UNCHANGED"
     },
     {
       "shopifyId": "15643805253920",
@@ -4363,7 +4580,8 @@
       "newSeoTitle": "Men's Full-Grain Leather Vertical Wallet | Zeratta",
       "newSeoDescription": "Shop men's full-grain leather vertical wallet at Zeratta. A full-grain cowhide wallet with a smooth finish and vertical silhouette.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15643806728480",
@@ -4383,7 +4601,8 @@
       "newSeoTitle": "Men's Cowhide Leather Snap-Tab Zip Wallet | Zeratta",
       "newSeoDescription": "Shop men's cowhide leather snap-tab zip wallet at Zeratta. A cowhide wallet with a snap tab, zipper and stitched detailing.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15643808497952",
@@ -4403,7 +4622,8 @@
       "newSeoTitle": "Men's Cowhide Vintage Fold-Out Wallet | Zeratta",
       "newSeoDescription": "Shop men's cowhide vintage fold-out wallet at Zeratta. A first-layer cowhide wallet with fold-out card storage and stitched detailing.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15643810660640",
@@ -4423,7 +4643,8 @@
       "newSeoTitle": "Men's Cowhide Double-Zip Wristlet Wallet | Zeratta",
       "newSeoDescription": "Shop men's cowhide double-zip wristlet wallet at Zeratta. A long first-layer cowhide wallet with a double-zip closure and wristlet design.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15643812397344",
@@ -4443,7 +4664,8 @@
       "newSeoTitle": "Men's Cowhide Vintage Vertical Zip Wallet | Zeratta",
       "newSeoDescription": "Shop men's cowhide vintage vertical zip wallet at Zeratta. A vertical cowhide wallet with zip and snap closures and dedicated card storage.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15643814166816",
@@ -4463,7 +4685,8 @@
       "newSeoTitle": "Men's Leather Zip-Around Wristlet Wallet | Zeratta",
       "newSeoDescription": "Shop men's leather zip-around wristlet wallet at Zeratta. A long leather wallet with zip-around closure and organized card, cash and coin compartments.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15643815051552",
@@ -4483,7 +4706,8 @@
       "newSeoTitle": "Men's Cowhide Classic Brown Snap Wallet | Zeratta",
       "newSeoDescription": "Shop men's cowhide classic brown snap wallet at Zeratta. A first-layer cowhide wallet with snap closure, card and bill compartments.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15643816427808",
@@ -4503,7 +4727,8 @@
       "newSeoTitle": "Men's Cowhide 12-Card Snap-Strap Wallet | Zeratta",
       "newSeoDescription": "Shop men's cowhide 12-card snap-strap wallet at Zeratta. A first-layer cowhide wallet with 12 card slots and a zippered coin pocket.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15643817804064",
@@ -4523,7 +4748,8 @@
       "newSeoTitle": "Men's Cowhide 24-Card Double-Zip Wallet | Zeratta",
       "newSeoDescription": "Shop men's cowhide 24-card double-zip wallet at Zeratta. An oil-treated cowhide wristlet with 24 card slots, four bill compartments and two zippered sections.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15643885994272",
@@ -4543,7 +4769,8 @@
       "newSeoTitle": "Men's Rectangular Ratchet Belt | Zeratta",
       "newSeoDescription": "Shop men's rectangular ratchet belt at Zeratta. A versatile belt with a rectangular automatic buckle and multiple finishes.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15643888550176",
@@ -4563,7 +4790,8 @@
       "newSeoTitle": "Men's Dark Brown Pin-Buckle Belt | Zeratta",
       "newSeoDescription": "Shop men's dark brown pin-buckle belt at Zeratta. A dark coffee-brown belt with a matte-black pin buckle.",
       "redirectRequired": false,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "UNCHANGED"
     },
     {
       "shopifyId": "15643891400992",
@@ -4583,7 +4811,8 @@
       "newSeoTitle": "Men's Espresso Vintage Pin-Buckle Belt | Zeratta",
       "newSeoDescription": "Shop men's espresso vintage pin-buckle belt at Zeratta. An espresso-tone vintage-inspired belt with an alloy pin buckle.",
       "redirectRequired": false,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "UNCHANGED"
     },
     {
       "shopifyId": "15643911094560",
@@ -4603,7 +4832,8 @@
       "newSeoTitle": "Men's Cowhide Vintage Pin-Buckle Belt | Zeratta",
       "newSeoDescription": "Shop men's cowhide vintage pin-buckle belt at Zeratta. A first-layer cowhide belt with a square alloy pin buckle.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15643913879840",
@@ -4623,7 +4853,8 @@
       "newSeoTitle": "Men's Distressed Pattern Casual Belt | Zeratta",
       "newSeoDescription": "Shop men's distressed pattern casual belt at Zeratta. A distressed-look casual belt with rectangular buckle and patterned finish.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15643917386016",
@@ -4643,7 +4874,8 @@
       "newSeoTitle": "Men's Embossed Pattern Belt | Zeratta",
       "newSeoDescription": "Shop men's embossed pattern belt at Zeratta. An embossed-pattern belt with pin-buckle styling and multiple decorative finishes.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15643920859424",
@@ -4663,7 +4895,8 @@
       "newSeoTitle": "Men's Slim Cowhide Rectangular-Buckle Belt | Zeratta",
       "newSeoDescription": "Shop men's slim cowhide rectangular-buckle belt at Zeratta. A slim cowhide belt with a classic rectangular gunmetal-tone buckle.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15643924791584",
@@ -4683,7 +4916,8 @@
       "newSeoTitle": "Men's Split Cowhide Classic Pin-Buckle Belt | Zeratta",
       "newSeoDescription": "Shop men's split cowhide classic pin-buckle belt at Zeratta. A split-cowhide belt with classic styling and multiple buckle finishes.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15643929968928",
@@ -4703,7 +4937,8 @@
       "newSeoTitle": "Men's Woven Stretch Belt | Zeratta",
       "newSeoDescription": "Shop men's woven stretch belt at Zeratta. A woven stretch belt with versatile color options and a classic everyday silhouette.",
       "redirectRequired": false,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "UNCHANGED"
     },
     {
       "shopifyId": "15643933278496",
@@ -4723,7 +4958,8 @@
       "newSeoTitle": "Men's Full-Grain Leather Black Ratchet Belt | Zeratta",
       "newSeoDescription": "Shop men's full-grain leather black ratchet belt at Zeratta. A black full-grain cowhide belt with a minimalist automatic alloy buckle.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15643937243424",
@@ -4743,7 +4979,8 @@
       "newSeoTitle": "Men's Open-Frame Ratchet Belt | Zeratta",
       "newSeoDescription": "Shop men's open-frame ratchet belt at Zeratta. A split-cowhide belt with an open-frame automatic buckle design.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15643941404960",
@@ -4763,7 +5000,8 @@
       "newSeoTitle": "Men's Rimless Square Sunglasses | Zeratta",
       "newSeoDescription": "Shop men's rimless square sunglasses at Zeratta. A square rimless silhouette with polycarbonate lenses and UV400 rating.",
       "redirectRequired": false,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "UNCHANGED"
     },
     {
       "shopifyId": "15643945238816",
@@ -4783,7 +5021,8 @@
       "newSeoTitle": "Men's Retro Shield Sunglasses | Zeratta",
       "newSeoDescription": "Shop men's retro shield sunglasses at Zeratta. A retro shield-inspired frame with non-polarized resin lenses and UV400 rating.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15643948286240",
@@ -4803,7 +5042,8 @@
       "newSeoTitle": "Men's Decorative Geometric Metal Sunglasses | Zeratta",
       "newSeoDescription": "Shop men's decorative geometric metal sunglasses at Zeratta. A geometric metal-frame silhouette with decorative detailing and varied lens colors.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15643951563040",
@@ -4823,7 +5063,8 @@
       "newSeoTitle": "Men's Diamond-Cut Rimless Sunglasses | Zeratta",
       "newSeoDescription": "Shop men's diamond-cut rimless sunglasses at Zeratta. A rimless design featuring diamond-cut lens edges and multiple tint options.",
       "redirectRequired": false,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "UNCHANGED"
     },
     {
       "shopifyId": "15643964801312",
@@ -4843,7 +5084,8 @@
       "newSeoTitle": "Men's Split Leather Automatic-Buckle Belt | Zeratta",
       "newSeoDescription": "Shop men's split leather automatic-buckle belt at Zeratta. A split-leather belt with an alloy automatic buckle for business and casual outfits.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15643967979808",
@@ -4863,7 +5105,8 @@
       "newSeoTitle": "Men's Retro Polarized Square Sunglasses | Zeratta",
       "newSeoDescription": "Shop men's retro polarized square sunglasses at Zeratta. A retro square polycarbonate frame with polarized TAC lenses and UV400 rating.",
       "redirectRequired": true,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "VERIFIED"
     },
     {
       "shopifyId": "15643970634016",
@@ -4883,7 +5126,17 @@
       "newSeoTitle": "Men's Double-Bridge Geometric Sunglasses | Zeratta",
       "newSeoDescription": "Shop men's double-bridge geometric sunglasses at Zeratta. A geometric alloy frame with a double bridge, polycarbonate lenses and UV400 rating.",
       "redirectRequired": false,
-      "migrationStatus": "PLANNED"
+      "migrationStatus": "VERIFIED",
+      "redirectStatus": "UNCHANGED"
     }
-  ]
+  ],
+  "verification": {
+    "productsVerified": 244,
+    "redirectsVerified": 229,
+    "unchangedHandles": 15,
+    "shopifyStatusPreserved": true,
+    "productDescriptionsPreserved": true,
+    "verifiedDate": "2026-12-16",
+    "supplierTitleLinksVerified": 185
+  }
 }
